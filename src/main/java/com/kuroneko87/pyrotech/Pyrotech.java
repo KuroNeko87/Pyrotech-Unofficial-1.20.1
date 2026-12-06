@@ -1,3 +1,7 @@
+/*
+ * Pyrotech (Unofficial Port) - Minecraft 1.20.1 Forge port of codetaylor's Pyrotech (Apache-2.0).
+ * Modified from the original by KuroNeko87. See NOTICE.
+ */
 package com.kuroneko87.pyrotech;
 
 import com.kuroneko87.pyrotech.config.PyrotechClientConfig;
