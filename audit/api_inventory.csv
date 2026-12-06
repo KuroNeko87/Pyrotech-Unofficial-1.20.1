@@ -1,0 +1,17 @@
+id,kind,symbol,source,status
+API-001,public API method,"PyrotechAPI.registerHammer(Item item, int harvestLevel)",src/api/java/com/codetaylor/mc/pyrotech/PyrotechAPI.java,not_started
+API-002,public API method,"IAirflowConsumerCapability.writeNBT(Capability<IAirflowConsumerCapability> capability, IAirflowConsumerCapability instance, EnumFacing side)",src/api/java/com/codetaylor/mc/pyrotech/IAirflowConsumerCapability.java,not_started
+API-003,public API method,"IAirflowConsumerCapability.readNBT(Capability<IAirflowConsumerCapability> capability, IAirflowConsumerCapability instance, EnumFacing side, NBTBase nbt)",src/api/java/com/codetaylor/mc/pyrotech/IAirflowConsumerCapability.java,not_started
+API-004,public API method,IAirflowConsumerCapability.call(),src/api/java/com/codetaylor/mc/pyrotech/IAirflowConsumerCapability.java,not_started
+API-005,capability interface,IAirflowConsumerCapability,src/api/java/com/codetaylor/mc/pyrotech/IAirflowConsumerCapability.java,not_started
+API-006,API consumer,PyrotechAPI.class,src/main/java/com/codetaylor/mc/pyrotech/ModPyrotech.java:81,not_started
+API-007,IMC,FMLInterModComms,src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/ModuleTechMachine.java:24,not_started
+API-008,capability (register),IFocusedPlayerData,src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/ModuleTechBasic.java:114,not_started
+API-009,capability (inject),IFocusedPlayerData,src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/capability/CapabilityFocused.java:9,not_started
+API-010,capability (register),ISpearEntityData,src/main/java/com/codetaylor/mc/pyrotech/modules/hunting/ModuleHunting.java:112,not_started
+API-011,capability (inject),ISpearEntityData,src/main/java/com/codetaylor/mc/pyrotech/modules/hunting/capability/CapabilitySpear.java:9,not_started
+API-012,capability (inject),IAirflowConsumerCapability,src/main/java/com/codetaylor/mc/pyrotech/modules/core/ModuleCore.java:71,not_started
+API-013,capability (register),IAirflowConsumerCapability,src/main/java/com/codetaylor/mc/pyrotech/modules/core/ModuleCore.java:114,not_started
+API-014,API consumer,API_INTERNAL.HAMMERS,src/main/java/com/codetaylor/mc/pyrotech/modules/core/ModuleCoreConfig.java:117,not_started
+API-015,posted event (extension point),NoHungerEventHandler,src/main/java/com/codetaylor/mc/pyrotech/modules/core/network/SCPacketNoHunger.java:32,not_started
+API-016,posted event (extension point),PlayerSleepInStrawBedEvent,src/main/java/com/codetaylor/mc/pyrotech/modules/core/block/BlockStrawBed.java:208,not_started

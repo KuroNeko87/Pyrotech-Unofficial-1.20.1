@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Pyrotech JEI client check (dev only): removal, exclusion, replacement by id, additions"
+  }
+}

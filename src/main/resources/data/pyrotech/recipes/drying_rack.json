@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "athenaeum:module_enabled",
+      "mod": "pyrotech",
+      "module": "tech.basic"
+    }
+  ],
+  "category": "misc",
+  "pattern": [
+    "SFS",
+    "FLF",
+    "SFS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:rods/wooden"
+    },
+    "F": {
+      "tag": "forge:string"
+    },
+    "L": {
+      "item": "minecraft:ladder"
+    }
+  },
+  "result": {
+    "item": "pyrotech:drying_rack",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "block.pyrotech.crude_drying_rack": "Crude Drying Rack",
+  "block.pyrotech.drying_rack": "Drying Rack",
+  "gui.pyrotech.jei.category.drying.rack": "Drying",
+  "gui.pyrotech.jei.drying.duration": "Duration: %s (%s ticks)",
+  "gui.pyrotech.jei.drying.environment": "Actual time = duration ÷ rack speed; speed depends on biome, rain, nearby fire and daylight",
+  "gui.pyrotech.jei.drying.inherited": "Inherited from crude drying rack recipe %s",
+  "gui.pyrotech.jei.drying.modifier.base": "× %s drying rack duration modifier",
+  "gui.pyrotech.jei.drying.modifier.crude_base": "× %s crude drying rack duration modifier",
+  "gui.pyrotech.jei.drying.modifier.inherited": "× %s inherited recipe duration modifier",
+  "gui.pyrotech.jei.drying.neutral": "About %s at neutral speed %s (rack speed modifier × %s)",
+  "gui.pyrotech.jei.drying.neutral.never": "Does not dry at neutral speed %s",
+  "gui.pyrotech.jei.drying.written": "Recipe time: %s ticks",
+  "item.pyrotech.plant_fibers": "Plant Fibers",
+  "item.pyrotech.plant_fibers_dried": "Dried Plant Fibers",
+  "item.pyrotech.pulp": "Pulp",
+  "item.pyrotech.straw": "Straw",
+  "itemGroup.pyrotech": "Pyrotech"
+}

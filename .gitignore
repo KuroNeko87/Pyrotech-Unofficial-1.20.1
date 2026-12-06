@@ -1,0 +1,25 @@
+# Gradle / IDE
+.gradle/
+build/
+out/
+run/
+runs/
+*.iml
+.idea/
+.vscode/
+logs/
+# Third-party jars with All-Rights-Reserved licenses (TAN, Serene Seasons, ...) - keep local only
+libs/
+# Extracted reference sources (keep the zips)
+reference/*/
+# Python
+__pycache__/
+# multiplayer verification (second dev client and its Gradle project cache)
+run-client1/
+run-client2/
+.gradle-client2/
+.gradle-server/
+.gradle-*/
+run-*/
+# pending commit message, consumed by Athenaeum tools/git/commit-pending.ps1
+.commitmsg

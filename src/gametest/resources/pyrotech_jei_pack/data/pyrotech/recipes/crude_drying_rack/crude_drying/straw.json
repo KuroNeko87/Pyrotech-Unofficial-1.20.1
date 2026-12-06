@@ -1,0 +1,11 @@
+{
+  "__comment": "JEI client check: an explicit recipe with the derived id replaces the inherited straw recipe.",
+  "type": "pyrotech:drying",
+  "ingredient": {
+    "item": "minecraft:wheat"
+  },
+  "result": {
+    "item": "minecraft:hay_block"
+  },
+  "time": 600
+}

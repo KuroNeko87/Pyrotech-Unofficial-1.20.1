@@ -1,0 +1,33 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven {
+            name = 'MinecraftForge'
+            url = 'https://maven.minecraftforge.net/'
+        }
+    }
+    // Plugin versions live here so the included ':athenaeum' subproject can apply FG unversioned.
+    plugins {
+        id 'net.minecraftforge.gradle' version '[6.0.24,6.2)'
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.8.0'
+}
+
+rootProject.name = 'pyrotech'
+
+// ---------------------------------------------------------------------------------------------
+// Athenaeum Unofficial (mandatory dependency) - Athenaeum docs/GRADLE_STRATEGY.md, Option B.
+// Development: the sibling folder ../Athenaeum is built as subproject ':athenaeum', so edits there
+// are picked up by Pyrotech's compile and run tasks without copying jars.
+// Release / isolation check: gradlew build -Dpyrotech.useMavenAthenaeum=true
+//   (uses com.kuroneko87:athenaeum:<athenaeum_version> from mavenLocal; run
+//    "gradlew publishToMavenLocal" in ../Athenaeum first).
+// ---------------------------------------------------------------------------------------------
+def athenaeumDir = file('../Athenaeum')
+if (athenaeumDir.isDirectory() && !Boolean.getBoolean('pyrotech.useMavenAthenaeum')) {
+    include ':athenaeum'
+    project(':athenaeum').projectDir = athenaeumDir
+}

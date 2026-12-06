@@ -1,0 +1,17 @@
+{
+  "type": "pyrotech:crude_drying",
+  "conditions": [
+    {
+      "type": "athenaeum:module_enabled",
+      "mod": "pyrotech",
+      "module": "tech.basic"
+    }
+  ],
+  "ingredient": {
+    "tag": "forge:crops/wheat"
+  },
+  "result": {
+    "item": "pyrotech:straw"
+  },
+  "time": 14400
+}

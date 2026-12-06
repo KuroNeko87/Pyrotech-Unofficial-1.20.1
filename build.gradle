@@ -1,0 +1,334 @@
+// Pyrotech (Unofficial Port) for Minecraft 1.20.1 Forge - KuroNeko87
+// Athenaeum Unofficial is a mandatory dependency; see settings.gradle and
+// ../Athenaeum/docs/GRADLE_STRATEGY.md for how it is wired in development and release builds.
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+def localAthenaeum = findProject(':athenaeum') != null
+if (localAthenaeum) {
+    // Its source sets must exist before the run configurations below reference them.
+    evaluationDependsOn(':athenaeum')
+}
+logger.lifecycle("[pyrotech] Athenaeum source: " + (localAthenaeum
+        ? "local subproject ${project(':athenaeum').projectDir}"
+        : "artifact com.kuroneko87:athenaeum:${athenaeum_version}"))
+
+// ---------------------------------------------------------------------------------------------
+// Toolchain guard: Pyrotech and Athenaeum must build against the same Minecraft/Forge/mappings.
+// ---------------------------------------------------------------------------------------------
+def toolchainKeys = ['minecraft_version', 'minecraft_version_range', 'forge_version', 'forge_version_range',
+                     'loader_version_range', 'mapping_channel', 'mapping_version']
+
+tasks.register('checkToolchain') {
+    group = 'verification'
+    description = 'Fails if ../Athenaeum/gradle.properties uses a different toolchain than this project.'
+    def athProps = file('../Athenaeum/gradle.properties')
+    inputs.files(file('gradle.properties'))
+    if (athProps.exists()) {
+        inputs.files(athProps)
+    }
+    doLast {
+        if (!athProps.exists()) {
+            logger.lifecycle("[pyrotech] checkToolchain: ../Athenaeum not found, skipped (artifact build).")
+            return
+        }
+        def mine = new Properties()
+        file('gradle.properties').withInputStream { mine.load(it) }
+        def theirs = new Properties()
+        athProps.withInputStream { theirs.load(it) }
+        def mismatches = toolchainKeys.findAll { mine.getProperty(it) != theirs.getProperty(it) }
+        if (!mismatches.isEmpty()) {
+            throw new GradleException("Toolchain mismatch with ../Athenaeum: " + mismatches.collect {
+                "${it}: pyrotech='${mine.getProperty(it)}' athenaeum='${theirs.getProperty(it)}'"
+            }.join(', '))
+        }
+    }
+}
+tasks.named('compileJava') { dependsOn 'checkToolchain' }
+
+// Let typed console commands (op, stop, ...) reach a dev server started with `gradlew runServer`.
+tasks.matching { it.name == 'runServer' }.configureEach { standardInput = System.in }
+
+// ---------------------------------------------------------------------------------------------
+// Scripting checks (A5.4): -Ppyrotech.lifecycle=none|crafttweaker|kubejs|both adds the scripting mods at runtime only,
+// installs src/lifecycle fixtures in run/lifecycle-<scenario>, and runs only the GameTest namespace pyrotech_scripting
+// (tools: Athenaeum verify-a1.ps1 step 'pyrotech-lifecycle'). Without it: ordinary dev runs in ./run.
+// ---------------------------------------------------------------------------------------------
+def lifecycle = (findProperty('pyrotech.lifecycle') ?: '').toString().trim().toLowerCase()
+if (!(lifecycle in ['', 'none', 'crafttweaker', 'kubejs', 'both'])) {
+    throw new GradleException("pyrotech.lifecycle must be one of none, crafttweaker, kubejs, both (got '${lifecycle}')")
+}
+def lifecycleCT = lifecycle in ['crafttweaker', 'both']
+def lifecycleKJS = lifecycle in ['kubejs', 'both']
+// Scripted ladder check (Athenaeum A6.3, D-A54; KI-18 item 8): -Ppyrotech.scripted=server|client runs a dedicated test
+// server or a scripted client in their own run folders (Athenaeum verify-a1.ps1 step 'pyrotech-scripted').
+def scripted = (findProperty('pyrotech.scripted') ?: '').toString().trim().toLowerCase()
+if (!(scripted in ['', 'server', 'client'])) {
+    throw new GradleException("pyrotech.scripted must be server or client (got '${scripted}')")
+}
+if (scripted && lifecycle) {
+    throw new GradleException('pyrotech.scripted and pyrotech.lifecycle cannot be combined')
+}
+// Every optional mod on one dedicated server (Athenaeum A6.3, verify step 'server', V7A): -Ppyrotech.gamestages=true
+// adds GameStages and Bookshelf at runtime only, together with -Ppyrotech.lifecycle (CraftTweaker, KubeJS).
+def gamestages = (findProperty('pyrotech.gamestages') ?: 'false').toString().trim().toLowerCase() == 'true'
+if (gamestages && !lifecycle) {
+    throw new GradleException('pyrotech.gamestages needs pyrotech.lifecycle')
+}
+def runDir = (lifecycle ? "run/lifecycle-${lifecycle}" : (scripted ? "run/scripted-${scripted}" : 'run')) + (gamestages ? '-gamestages' : '')
+// JEI checks (A5.5): -Ppyrotech.jei=true adds JEI at runtime (dev runs only; JEI stays optional, compile-only API) and
+// makes runClient run the automatic JEI client check (JeiClientDriver: fresh world, checks, screenshots, exit).
+def jei = (findProperty('pyrotech.jei') ?: 'false').toString().trim().toLowerCase() == 'true'
+if (lifecycle) {
+    logger.lifecycle("[pyrotech] scripting scenario '${lifecycle}' (CraftTweaker=${lifecycleCT}, KubeJS=${lifecycleKJS}), run dir ${runDir}")
+}
+
+// Source sets: main (the mod) + gametest (GameTests and their fixtures, part of the dev `pyrotech` mod only; never
+// published: the jar is built from main alone and verifyReleaseJar checks it).
+sourceSets {
+    gametest {
+        compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
+        runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output
+    }
+}
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            workingDirectory project.file(runDir)
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            // Mojmap-built mods with mixins (KubeJS, CraftTweaker) need refmap remapping in FG dev runs (as Athenaeum).
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            if (lifecycle) {
+                property 'pyrotech.lifecycle.scenario', lifecycle
+            }
+            mods {
+                pyrotech { source sourceSets.main; source sourceSets.gametest }
+                if (localAthenaeum) {
+                    athenaeum { source project(':athenaeum').sourceSets.main }
+                }
+            }
+        }
+        client {
+            if (scripted == 'client') {
+                property 'pyrotech.scripted.client', 'true'
+                args '--username', 'ScriptedLadder'
+            }
+            if (jei) {
+                property 'pyrotech.jei.client', 'true'
+                property 'pyrotech.jei.exitWhenDone', 'true'
+            }
+            // Multiplayer verification (docs/audits/A2_MULTIPLAYER_CHECK.md): a second client needs its own folder and
+            // name, e.g. "-Ppyrotech.clientDir=run-client2" "-Ppyrotech.username=PlayerB" (quoted for PowerShell)
+            if (project.hasProperty('pyrotech.clientDir')) {
+                workingDirectory project.file(project.property('pyrotech.clientDir'))
+            }
+            if (project.hasProperty('pyrotech.username')) {
+                args '--username', project.property('pyrotech.username')
+            }
+        }
+        server {
+            args '--nogui'
+            if (scripted == 'server') {
+                property 'pyrotech.scripted.server', 'true'
+            }
+        }
+        gameTestServer {
+            // scripting scenarios run only the scripting checks; ordinary runs only Pyrotech's own
+            property 'forge.enabledGameTestNamespaces', lifecycle ? 'pyrotech_scripting' : mod_id
+        }
+    }
+}
+
+repositories {
+    mavenLocal()
+    // JEI (optional integration: compile-only API; runtime only in -Ppyrotech.jei runs), as Athenaeum
+    maven {
+        url = 'https://maven.blamejared.com/'
+        content { includeGroup 'mezz.jei' }
+    }
+    // CraftTweaker (compile-only API; runtime in scripting scenarios) and KubeJS: Curse Maven, as Athenaeum
+    maven {
+        url = 'https://cursemaven.com'
+        content { includeGroup 'curse.maven' }
+    }
+    // Rhino, required by KubeJS (scripting scenarios only)
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+    // Architectury API, required by KubeJS (scripting scenarios only)
+    maven {
+        url = 'https://maven.architectury.dev/'
+        content { includeGroup 'dev.architectury' }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+
+    if (localAthenaeum) {
+        // Compile against the project, but run from its class/resource folders only: Athenaeum's jar is
+        // reobfuscated in place (SRG names) and must never reach a dev runtime classpath (A1 audit F9:
+        // `implementation project(':athenaeum')` put build/libs/athenaeum-*.jar on it twice).
+        compileOnly project(':athenaeum')
+        runtimeOnly files(project(':athenaeum').sourceSets.main.output)
+    } else {
+        implementation fg.deobf("com.kuroneko87:athenaeum:${athenaeum_version}")
+    }
+
+    // JEI integration (A5.5, integration.jei): compile-only, loaded only when JEI is installed.
+    compileOnly fg.deobf("mezz.jei:jei-${minecraft_version}-common-api:${jei_version}")
+    compileOnly fg.deobf("mezz.jei:jei-${minecraft_version}-forge-api:${jei_version}")
+    if (jei) {
+        runtimeOnly fg.deobf("mezz.jei:jei-${minecraft_version}-forge:${jei_version}")
+    }
+
+    // CraftTweaker integration (A5.4, integration.crafttweaker): compile-only, loaded only when CraftTweaker is installed.
+    compileOnly fg.deobf("curse.maven:crafttweaker-239197:${crafttweaker_curse_file}")
+
+    // Scripting scenarios only: runtime-only, never part of the jar or of any published metadata.
+    if (lifecycleCT) {
+        runtimeOnly fg.deobf("curse.maven:crafttweaker-239197:${crafttweaker_curse_file}")
+    }
+    if (gamestages) { // Modrinth player jars, no dependency metadata (as Athenaeum, A5.2)
+        runtimeOnly fg.deobf("maven.modrinth:game-stages:${gamestages_modrinth_version}")
+        runtimeOnly fg.deobf("maven.modrinth:bookshelf-lib:${bookshelf_modrinth_version}")
+    }
+    if (lifecycleKJS) {
+        runtimeOnly fg.deobf("curse.maven:kubejs-238086:${kubejs_curse_file}")
+        runtimeOnly fg.deobf("maven.modrinth:sk9knFPE:${rhino_modrinth_version}")
+        runtimeOnly fg.deobf("dev.architectury:architectury-forge:${architectury_version}")
+    }
+}
+
+// Installs the scripting fixtures for the selected scenario (phase "full" active, every phase under
+// pyrotech-lifecycle/variants for the GameTest to switch), removing stale copies, before any run task.
+def prepareLifecycleRun = tasks.register('prepareLifecycleRun') {
+    group = 'verification'
+    description = 'Installs the CraftTweaker/KubeJS scripting fixtures for -Ppyrotech.lifecycle runs.'
+    onlyIf { lifecycle != '' }
+    def dir = file(runDir)
+    def sources = fileTree('src/lifecycle')
+    inputs.files(sources)
+    outputs.upToDateWhen { false }
+    doLast {
+        def ctTarget = new File(dir, 'scripts/pyrotech_lifecycle.zs')
+        def kjsTarget = new File(dir, 'kubejs/server_scripts/pyrotech_lifecycle.js')
+        ctTarget.delete()
+        kjsTarget.delete()
+        def variants = new File(dir, 'pyrotech-lifecycle/variants')
+        variants.deleteDir()
+        variants.mkdirs()
+        sources.each { f -> new File(variants, "${f.parentFile.name}-${f.name}").bytes = f.bytes }
+        if (lifecycleCT) {
+            ctTarget.parentFile.mkdirs()
+            ctTarget.bytes = file('src/lifecycle/crafttweaker/full.zs').bytes
+        }
+        if (lifecycleKJS) {
+            kjsTarget.parentFile.mkdirs()
+            kjsTarget.bytes = file('src/lifecycle/kubejs/full.js').bytes
+        }
+    }
+}
+tasks.matching { it.name in ['runClient', 'runServer', 'runGameTestServer'] }.configureEach {
+    dependsOn prepareLifecycleRun
+}
+
+def replaceProperties = [
+        minecraft_version      : minecraft_version, minecraft_version_range: minecraft_version_range,
+        forge_version          : forge_version, forge_version_range: forge_version_range,
+        loader_version_range   : loader_version_range,
+        mod_id                 : mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
+        mod_authors            : mod_authors, mod_credits: mod_credits, mod_description: mod_description,
+        mod_issue_tracker      : mod_issue_tracker, mod_display_url: mod_display_url,
+        athenaeum_version_range: athenaeum_version_range,
+]
+
+tasks.named('processResources', ProcessResources).configure {
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title'   : mod_id,
+                'Specification-Vendor'  : 'KuroNeko87',
+                'Specification-Version' : '1',
+                'Implementation-Title'  : project.name,
+                'Implementation-Version': project.jar.archiveVersion,
+                'Implementation-Vendor' : 'KuroNeko87'
+        ])
+    }
+    from('LICENSE') { into 'META-INF' }
+    from('NOTICE') { into 'META-INF' }
+    finalizedBy 'reobfJar'
+}
+
+// Release packaging check: runs after reobfJar, as part of `build`.
+def verifyReleaseJar = tasks.register('verifyReleaseJar') {
+    group = 'verification'
+    description = 'Checks the reobfuscated Pyrotech jar: expanded metadata, mandatory Athenaeum dependency, nothing bundled.'
+    dependsOn 'reobfJar'
+    def jarFile = tasks.named('jar', Jar).flatMap { it.archiveFile }
+    inputs.file(jarFile)
+    doLast {
+        def problems = []
+        def zip = new java.util.zip.ZipFile(jarFile.get().asFile)
+        try {
+            def names = zip.entries().toList()*.name
+            names.findAll { it.startsWith('com/kuroneko87/athenaeum/') || it.contains('testmod') || it.contains('/gametest/')
+                    || it.startsWith('data/pyrotech/structures/') || it.startsWith('data/pyrotech_scripting/')
+                    || it.startsWith('pyrotech_jei_pack/') || it.startsWith('data/pyrotech_jei/') || it.contains('pyrotech-lifecycle')
+                    || it.startsWith('data/pyrotech/recipes/gametest/') || it.startsWith('data/pyrotech/athenaeum/stage_requirements/')
+                    || it.endsWith('.zs') || it.endsWith('.js') }.each {
+                problems << "foreign/test entry bundled in Pyrotech jar: ${it}"
+            }
+            // A5.6: optional integrations are compile-only; nothing of them (or any nested jar) may be bundled
+            names.findAll { it.startsWith('mezz/') || it.startsWith('com/blamejared/') || it.startsWith('org/openzen/')
+                    || it.startsWith('dev/latvian/') || it.startsWith('dev/architectury/') || it.startsWith('net/darkhax/')
+                    || it.startsWith('META-INF/jarjar/') || it.endsWith('.jar') }.each {
+                problems << "bundled optional dependency in release jar: ${it}"
+            }
+            ['META-INF/mods.toml', 'META-INF/LICENSE', 'META-INF/NOTICE', 'pack.mcmeta'].each {
+                if (!(it in names)) problems << "missing ${it}"
+            }
+            def toml = zip.getInputStream(zip.getEntry('META-INF/mods.toml')).text
+            if (toml.contains('${')) problems << 'mods.toml contains unexpanded ${...} placeholders'
+            if (!toml.contains('modId="pyrotech"')) problems << 'mods.toml does not declare modId="pyrotech"'
+            def ath = toml.indexOf('modId="athenaeum"')
+            if (ath < 0 || !toml.substring(ath).contains('mandatory=true')) problems << 'mods.toml must declare athenaeum as a mandatory dependency'
+        } finally {
+            zip.close()
+        }
+        if (problems) {
+            throw new GradleException("Release jar check failed:\n - " + problems.join('\n - '))
+        }
+        logger.lifecycle("[pyrotech] verifyReleaseJar: OK (${jarFile.get().asFile.name})")
+    }
+}
+tasks.named('build') { dependsOn verifyReleaseJar }
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

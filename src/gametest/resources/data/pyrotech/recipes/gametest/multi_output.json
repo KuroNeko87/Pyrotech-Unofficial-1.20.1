@@ -1,0 +1,7 @@
+{
+  "__comment": "GameTest fixture (dev runs only): result count above the 1-item output slot (1.12 lost all but one).",
+  "type": "pyrotech:crude_drying",
+  "ingredient": { "item": "minecraft:fern" },
+  "result": { "item": "minecraft:stick", "count": 3 },
+  "time": 40
+}

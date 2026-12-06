@@ -1,0 +1,4585 @@
+{
+  "item_variables": {
+    "sand": "minecraft:sand",
+    "sandRed": "minecraft:sand[BlockSand.EnumType.RED_SAND.getMetadata()]",
+    "dirtAny": "minecraft:dirt[*]",
+    "farmlandAny": "minecraft:farmland[*]",
+    "mycelium": "minecraft:mycelium",
+    "dirt": "minecraft:dirt[BlockDirt.DirtType.DIRT.getMetadata()]",
+    "grass": "minecraft:grass",
+    "grassPath": "minecraft:grass_path",
+    "gravel": "minecraft:gravel",
+    "tallGrassAny": "minecraft:tallgrass[*]",
+    "coalOre": "minecraft:coal_ore",
+    "clay": "minecraft:clay",
+    "cobblestone": "minecraft:cobblestone",
+    "flint": "minecraft:flint",
+    "boneMeal": "minecraft:dye[15]",
+    "coal": "minecraft:coal",
+    "clayBall": "minecraft:clay_ball",
+    "fossilOre": "pyrotech:fossil_ore",
+    "rockStone": "pyrotech:rock[BlockRock.STONE]",
+    "rockGranite": "pyrotech:rock[BlockRock.GRANITE]",
+    "rockDiorite": "pyrotech:rock[BlockRock.DIORITE]",
+    "rockAndesite": "pyrotech:rock[BlockRock.ANDESITE]",
+    "rockDirt": "pyrotech:rock[BlockRock.DIRT]",
+    "rockMud": "pyrotech:rock[BlockRock.MUD]",
+    "rockSand": "pyrotech:rock[BlockRock.SAND]",
+    "rockSandRed": "pyrotech:rock[BlockRock.SAND_RED]",
+    "rockGrass": "pyrotech:rock_grass",
+    "cobbledAndesite": "pyrotech:cobblestone[BlockCobblestone.ANDESITE]",
+    "cobbledDiorite": "pyrotech:cobblestone[BlockCobblestone.DIORITE]",
+    "cobbledGranite": "pyrotech:cobblestone[BlockCobblestone.GRANITE]",
+    "cobbledLimestone": "pyrotech:cobblestone[BlockCobblestone.LIMESTONE]",
+    "mulchedFarmland": "pyrotech:farmland_mulched",
+    "mud": "pyrotech:mud",
+    "flintShard": "pyrotech:material[ItemMaterial.FLINT_SHARD]",
+    "boneShard": "pyrotech:material[ItemMaterial.BONE_SHARD]",
+    "plantFibers": "pyrotech:material[ItemMaterial.PLANT_FIBERS]",
+    "plantFibersDried": "pyrotech:material[ItemMaterial.PLANT_FIBERS_DRIED]",
+    "coalPieces": "pyrotech:material[ItemMaterial.COAL_PIECES]",
+    "clayLump": "pyrotech:material[ItemMaterial.CLAY_LUMP]",
+    "strangeTuber": "pyrotech:strange_tuber"
+  },
+  "rules": [
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-001",
+      "rule_group": "grass_tall",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[grass_tall]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "------------------------------------------------------------------------- / - Tall Grass / -------------------------------------------------------------------------",
+      "match_blocks": "minecraft:tallgrass[*]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST EMPTY",
+      "replace_strategy": "ADD",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "80",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:material[ItemMaterial.PLANT_FIBERS]",
+          "range": "range(1, 2)",
+          "weight": "35",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:material[ItemMaterial.PLANT_FIBERS_DRIED]",
+          "range": "range(1, 2)",
+          "weight": "5",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:strange_tuber",
+          "range": "range(1, 2)",
+          "weight": "2",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:118",
+      "proposed_modern": "GLM + custom condition pyrotech:empty_main_hand (or match_tool absent item)",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-002",
+      "rule_group": "grass_tall",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[grass_tall]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "",
+      "match_blocks": "minecraft:tallgrass[*]",
+      "harvester_type": "PLAYER",
+      "main_hand": "",
+      "replace_strategy": "ADD",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "80",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:material[ItemMaterial.PLANT_FIBERS]",
+          "range": "range(1, 2)",
+          "weight": "35",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:material[ItemMaterial.PLANT_FIBERS_DRIED]",
+          "range": "range(1, 2)",
+          "weight": "5",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:134",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-003",
+      "rule_group": "dirt",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[dirt]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "------------------------------------------------------------------------- / - Dirt / ------------------------------------------------------------------------- / Explosion / Drops dirt clumps",
+      "match_blocks": "minecraft:dirt[*], minecraft:farmland[*], pyrotech:farmland_mulched, minecraft:mycelium",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.DIRT]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:159",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-004",
+      "rule_group": "dirt",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[dirt]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Not a shovel / Drops dirt clumps",
+      "match_blocks": "minecraft:dirt[*], minecraft:farmland[*], pyrotech:farmland_mulched, minecraft:mycelium",
+      "harvester_type": "ANY",
+      "main_hand": "BLACKLIST shovel;0;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIRT]",
+          "range": "range(1, 3)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:178",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1, 2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-005",
+      "rule_group": "dirt",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[dirt]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 0 / Drops dirt clumps",
+      "match_blocks": "minecraft:dirt[*], minecraft:farmland[*], pyrotech:farmland_mulched, minecraft:mycelium",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;1;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIRT]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:195",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-006",
+      "rule_group": "dirt",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[dirt]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 1 / Drops dirt clumps",
+      "match_blocks": "minecraft:dirt[*], minecraft:farmland[*], pyrotech:farmland_mulched, minecraft:mycelium",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;2;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIRT]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:215",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-007",
+      "rule_group": "mud",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[mud]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "------------------------------------------------------------------------- / - Mud / ------------------------------------------------------------------------- / Explosion / Drops mud clumps",
+      "match_blocks": "pyrotech:mud",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.MUD]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:242",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-008",
+      "rule_group": "mud",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[mud]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Not a shovel / Drops mud clumps",
+      "match_blocks": "pyrotech:mud",
+      "harvester_type": "ANY",
+      "main_hand": "BLACKLIST shovel;0;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.MUD]",
+          "range": "range(1, 3)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:258",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1, 2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-009",
+      "rule_group": "mud",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[mud]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 0 / Drops mud clumps",
+      "match_blocks": "pyrotech:mud",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;1;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.MUD]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:272",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-010",
+      "rule_group": "mud",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[mud]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 1 / Drops mud clumps",
+      "match_blocks": "pyrotech:mud",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;2;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.MUD]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:289",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-011",
+      "rule_group": "grass",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[grass]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "------------------------------------------------------------------------- / - Grass / ------------------------------------------------------------------------- / Explosion / Drops dirt clumps",
+      "match_blocks": "minecraft:grass, minecraft:grass_path",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.DIRT]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:313",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1, 2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-012",
+      "rule_group": "grass",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[grass]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Empty hand / Drops dirt clumps and strange tubers",
+      "match_blocks": "minecraft:grass, minecraft:grass_path",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST EMPTY",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIRT]",
+          "range": "range(1, 3)",
+          "weight": "5",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:strange_tuber",
+          "range": "range(1, 2)",
+          "weight": "2",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:330",
+      "proposed_modern": "GLM + custom condition pyrotech:empty_main_hand (or match_tool absent item); replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1, 2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-013",
+      "rule_group": "grass",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[grass]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Not a shovel / Drops dirt clumps",
+      "match_blocks": "minecraft:grass, minecraft:grass_path",
+      "harvester_type": "ANY",
+      "main_hand": "BLACKLIST shovel;0;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIRT]",
+          "range": "range(1, 3)",
+          "weight": "50",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:349",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1, 2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-014",
+      "rule_group": "grass",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[grass]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 0 / Drops dirt clumps, grass clumps, and Strange Tubers",
+      "match_blocks": "minecraft:grass, minecraft:grass_path",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;1;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIRT]",
+          "range": "range(2, 4)",
+          "weight": "400",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:367",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-015",
+      "rule_group": "grass",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[grass]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 1 / Drops dirt clumps and grass clumps",
+      "match_blocks": "minecraft:grass, minecraft:grass_path",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;2;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.DIRT]",
+          "range": "range(1, 3)",
+          "weight": "300",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock_grass",
+          "range": "range(1, 3)",
+          "weight": "200",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:387",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(0, 1)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-016",
+      "rule_group": "grass",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[grass]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel Any / Adds grass clumps to drops",
+      "match_blocks": "minecraft:grass, minecraft:grass_path",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST shovel;-1;-1",
+      "replace_strategy": "ADD",
+      "drops": [
+        {
+          "items": "pyrotech:rock_grass",
+          "range": "range(1, 3)",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": true,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:408",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering)",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-017",
+      "rule_group": "sand",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sand]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "------------------------------------------------------------------------- / - Sand / ------------------------------------------------------------------------- / Explosion",
+      "match_blocks": "minecraft:sand",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.SAND]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:433",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-018",
+      "rule_group": "sand",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sand]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Not a shovel",
+      "match_blocks": "minecraft:sand",
+      "harvester_type": "ANY",
+      "main_hand": "BLACKLIST shovel;0;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SAND]",
+          "range": "range(1, 3)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:448",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-019",
+      "rule_group": "sand",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sand]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 0",
+      "match_blocks": "minecraft:sand",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;1;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SAND]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:461",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-020",
+      "rule_group": "sand",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sand]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 1",
+      "match_blocks": "minecraft:sand",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;2;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SAND]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:475",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-021",
+      "rule_group": "sand_red",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sand_red]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "------------------------------------------------------------------------- / - Red Sand / ------------------------------------------------------------------------- / Explosion",
+      "match_blocks": "minecraft:sand[BlockSand.EnumType.RED_SAND.getMetadata()]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.SAND_RED]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:498",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-022",
+      "rule_group": "sand_red",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sand_red]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Not a shovel",
+      "match_blocks": "minecraft:sand[BlockSand.EnumType.RED_SAND.getMetadata()]",
+      "harvester_type": "ANY",
+      "main_hand": "BLACKLIST shovel;0;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SAND_RED]",
+          "range": "range(1, 3)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:513",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-023",
+      "rule_group": "sand_red",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sand_red]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 0",
+      "match_blocks": "minecraft:sand[BlockSand.EnumType.RED_SAND.getMetadata()]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;1;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SAND_RED]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:526",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-024",
+      "rule_group": "sand_red",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sand_red]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 1",
+      "match_blocks": "minecraft:sand[BlockSand.EnumType.RED_SAND.getMetadata()]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;2;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SAND_RED]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:540",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-025",
+      "rule_group": "gravel",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[gravel]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "------------------------------------------------------------------------- / - Gravel / ------------------------------------------------------------------------- / Explosion",
+      "match_blocks": "minecraft:gravel",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "360",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(1)",
+          "weight": "10",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(1)",
+          "weight": "10",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(1)",
+          "weight": "10",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(1)",
+          "weight": "10",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:563",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-026",
+      "rule_group": "gravel",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[gravel]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Not a shovel",
+      "match_blocks": "minecraft:gravel",
+      "harvester_type": "ANY",
+      "main_hand": "BLACKLIST shovel;0;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(1, 3)",
+          "weight": "10",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(1, 3)",
+          "weight": "10",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(1, 3)",
+          "weight": "10",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(1, 3)",
+          "weight": "10",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:581",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-027",
+      "rule_group": "gravel",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[gravel]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 0",
+      "match_blocks": "minecraft:gravel",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;1;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(1, 2)",
+          "weight": "2",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(1, 2)",
+          "weight": "2",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(1, 2)",
+          "weight": "2",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(1, 2)",
+          "weight": "2",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:597",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-028",
+      "rule_group": "gravel",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[gravel]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 1",
+      "match_blocks": "minecraft:gravel",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;2;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(1, 3)",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(1, 3)",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(1, 3)",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(1, 3)",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:617",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-029",
+      "rule_group": "clay",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[clay]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "------------------------------------------------------------------------- / - Clay / ------------------------------------------------------------------------- / Not a shovel",
+      "match_blocks": "minecraft:clay",
+      "harvester_type": "ANY",
+      "main_hand": "BLACKLIST shovel;0;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:material[ItemMaterial.CLAY_LUMP]",
+          "range": "range(1, 3)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:646",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(2)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-030",
+      "rule_group": "clay",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[clay]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 0",
+      "match_blocks": "minecraft:clay",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;1;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:material[ItemMaterial.CLAY_LUMP]",
+          "range": "range(1, 2)",
+          "weight": "90",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "minecraft:clay_ball",
+          "range": "range(1, 2)",
+          "weight": "10",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:659",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-031",
+      "rule_group": "clay",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[clay]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Shovel 1",
+      "match_blocks": "minecraft:clay",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST shovel;2;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:material[ItemMaterial.CLAY_LUMP]",
+          "range": "range(1, 4)",
+          "weight": "40",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "minecraft:clay_ball",
+          "range": "range(1, 2)",
+          "weight": "30",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "minecraft:clay_ball",
+          "range": "range(1, 2)",
+          "weight": "30",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:675",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-032",
+      "rule_group": "ore_coal",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[ore_coal]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "------------------------------------------------------------------------- / - Coal / ------------------------------------------------------------------------- / Non-Player",
+      "match_blocks": "minecraft:coal_ore",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(2, 4)",
+          "weight": "8",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:material[ItemMaterial.COAL_PIECES]",
+          "range": "range(1, 2)",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:700",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-033",
+      "rule_group": "ore_coal",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[ore_coal]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe",
+      "match_blocks": "minecraft:coal_ore",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(2, 4)",
+          "weight": "8",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:material[ItemMaterial.COAL_PIECES]",
+          "range": "range(1, 2)",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:716",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-034",
+      "rule_group": "ore_coal",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[ore_coal]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe",
+      "match_blocks": "minecraft:coal_ore",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(1, 2)",
+          "weight": "8",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:material[ItemMaterial.COAL_PIECES]",
+          "range": "range(2, 4)",
+          "weight": "8",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:735",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-035",
+      "rule_group": "ore_coal",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[ore_coal]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Iron Pickaxe",
+      "match_blocks": "minecraft:coal_ore",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;3;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:material[ItemMaterial.COAL_PIECES]",
+          "range": "range(4, 8, 4)",
+          "weight": "35",
+          "weight_per_fortune": "",
+          "count_per_fortune": "4",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "minecraft:coal",
+          "range": "range(1, 1)",
+          "weight": "65",
+          "weight_per_fortune": "1",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:752",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-036",
+      "rule_group": "ore_coal",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[ore_coal]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Diamond+ Pickaxe",
+      "match_blocks": "minecraft:coal_ore",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;4;-1",
+      "replace_strategy": "ADD",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "minecraft:coal",
+          "range": "range(1, 1)",
+          "weight": "1",
+          "weight_per_fortune": "1",
+          "count_per_fortune": "",
+          "silktouch": true,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:767",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering)",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-037",
+      "rule_group": "ore_fossil",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[ore_fossil]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "------------------------------------------------------------------------- / - Fossil Ore / ------------------------------------------------------------------------- / Non-Player",
+      "match_blocks": "pyrotech:fossil_ore",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(2, 4)",
+          "weight": "8",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:material[ItemMaterial.BONE_SHARD]",
+          "range": "range(1, 2)",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:790",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-038",
+      "rule_group": "ore_fossil",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[ore_fossil]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:fossil_ore",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(2, 4)",
+          "weight": "8",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:material[ItemMaterial.BONE_SHARD]",
+          "range": "range(1)",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:805",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(2)",
+      "drop_strategy": "UNIQUE",
+      "id": "DRT-039",
+      "rule_group": "ore_fossil",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[ore_fossil]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:fossil_ore",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(2, 4)",
+          "weight": "6",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "minecraft:dye[15]",
+          "range": "range(1)",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:material[ItemMaterial.BONE_SHARD]",
+          "range": "range(2, 3)",
+          "weight": "2",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "dropCount",
+        "dropStrategy",
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:825",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-040",
+      "rule_group": "ore_fossil",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[ore_fossil]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Tier 2+",
+      "match_blocks": "pyrotech:fossil_ore",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "ADD",
+      "drops": [
+        {
+          "items": "minecraft:cobblestone, pyrotech:rock[BlockRock.STONE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": true,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:material[ItemMaterial.BONE_SHARD]",
+          "range": "range(2, 4)",
+          "weight": "5",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": true,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:843",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-041",
+      "rule_group": "sandstone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sandstone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "minecraft:sandstone[*]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.SANDSTONE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:861 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-042",
+      "rule_group": "sandstone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sandstone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "minecraft:sandstone[*]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SANDSTONE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:861 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-043",
+      "rule_group": "sandstone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sandstone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:sandstone[*]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SANDSTONE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:861 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-044",
+      "rule_group": "sandstone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sandstone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:sandstone[*]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SANDSTONE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:861 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-045",
+      "rule_group": "sandstone_red",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sandstone_red]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "minecraft:red_sandstone[*]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.SANDSTONE_RED]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:871 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-046",
+      "rule_group": "sandstone_red",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sandstone_red]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "minecraft:red_sandstone[*]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SANDSTONE_RED]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:871 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-047",
+      "rule_group": "sandstone_red",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sandstone_red]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:red_sandstone[*]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SANDSTONE_RED]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:871 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-048",
+      "rule_group": "sandstone_red",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[sandstone_red]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:red_sandstone[*]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.SANDSTONE_RED]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:871 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-049",
+      "rule_group": "limestone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[limestone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "pyrotech:limestone",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.LIMESTONE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:881 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-050",
+      "rule_group": "limestone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[limestone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "pyrotech:limestone",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.LIMESTONE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:881 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-051",
+      "rule_group": "limestone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[limestone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:limestone",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.LIMESTONE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:881 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-052",
+      "rule_group": "limestone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[limestone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:limestone",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.LIMESTONE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:881 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-053",
+      "rule_group": "limestone_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[limestone_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.LIMESTONE]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.LIMESTONE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:886 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-054",
+      "rule_group": "limestone_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[limestone_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.LIMESTONE]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.LIMESTONE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:886 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-055",
+      "rule_group": "limestone_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[limestone_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.LIMESTONE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.LIMESTONE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:886 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-056",
+      "rule_group": "limestone_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[limestone_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.LIMESTONE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.LIMESTONE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.LIMESTONE]",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:886 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-057",
+      "rule_group": "limestone_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[limestone_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "block replace (silk touch excluded): breaking yields the replacement block",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.LIMESTONE]",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.LIMESTONE]",
+          "range": "",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": "EXCLUDED",
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:887 (via addBlockReplace template 1005)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-058",
+      "rule_group": "netherrack",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[netherrack]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "minecraft:netherrack[BlockStone.STONE]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock_netherrack",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:897 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-059",
+      "rule_group": "netherrack",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[netherrack]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "minecraft:netherrack[BlockStone.STONE]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock_netherrack",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:897 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-060",
+      "rule_group": "netherrack",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[netherrack]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:netherrack[BlockStone.STONE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock_netherrack",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:897 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-061",
+      "rule_group": "netherrack",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[netherrack]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:netherrack[BlockStone.STONE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock_netherrack",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:897 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-062",
+      "rule_group": "stone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[stone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "minecraft:stone[BlockStone.STONE]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:907 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-063",
+      "rule_group": "stone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[stone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "minecraft:stone[BlockStone.STONE]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:907 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-064",
+      "rule_group": "stone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[stone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.STONE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:907 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-065",
+      "rule_group": "stone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[stone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.STONE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:907 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-066",
+      "rule_group": "cobblestone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[cobblestone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "minecraft:cobblestone",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:913 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-067",
+      "rule_group": "cobblestone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[cobblestone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "minecraft:cobblestone",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:913 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-068",
+      "rule_group": "cobblestone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[cobblestone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:cobblestone",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:913 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-069",
+      "rule_group": "cobblestone",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[cobblestone]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:cobblestone",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.STONE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:913 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-070",
+      "rule_group": "diorite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "minecraft:stone[BlockStone.DIORITE]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:924 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-071",
+      "rule_group": "diorite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "minecraft:stone[BlockStone.DIORITE]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:924 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-072",
+      "rule_group": "diorite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.DIORITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:924 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-073",
+      "rule_group": "diorite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.DIORITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.DIORITE]",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:924 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-074",
+      "rule_group": "diorite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "block replace (silk touch excluded): breaking yields the replacement block",
+      "match_blocks": "minecraft:stone[BlockStone.DIORITE]",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.DIORITE]",
+          "range": "",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": "EXCLUDED",
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:925 (via addBlockReplace template 1005)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-075",
+      "rule_group": "diorite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "minecraft:stone[BlockStone.DIORITE_SMOOTH]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:932 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-076",
+      "rule_group": "diorite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "minecraft:stone[BlockStone.DIORITE_SMOOTH]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:932 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-077",
+      "rule_group": "diorite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.DIORITE_SMOOTH]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:932 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-078",
+      "rule_group": "diorite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.DIORITE_SMOOTH]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "minecraft:stone[BlockStone.DIORITE]",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:932 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-079",
+      "rule_group": "diorite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "block replace (silk touch excluded): breaking yields the replacement block",
+      "match_blocks": "minecraft:stone[BlockStone.DIORITE_SMOOTH]",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "minecraft:stone[BlockStone.DIORITE]",
+          "range": "",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": "EXCLUDED",
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:933 (via addBlockReplace template 1005)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-080",
+      "rule_group": "diorite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.DIORITE]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:938 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-081",
+      "rule_group": "diorite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.DIORITE]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:938 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-082",
+      "rule_group": "diorite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.DIORITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:938 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-083",
+      "rule_group": "diorite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.DIORITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.DIORITE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.DIORITE]",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:938 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-084",
+      "rule_group": "diorite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[diorite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "block replace (silk touch excluded): breaking yields the replacement block",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.DIORITE]",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.DIORITE]",
+          "range": "",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": "EXCLUDED",
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:939 (via addBlockReplace template 1005)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-085",
+      "rule_group": "andesite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "minecraft:stone[BlockStone.ANDESITE]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:950 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-086",
+      "rule_group": "andesite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "minecraft:stone[BlockStone.ANDESITE]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:950 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-087",
+      "rule_group": "andesite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.ANDESITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:950 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-088",
+      "rule_group": "andesite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.ANDESITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.ANDESITE]",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:950 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-089",
+      "rule_group": "andesite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "block replace (silk touch excluded): breaking yields the replacement block",
+      "match_blocks": "minecraft:stone[BlockStone.ANDESITE]",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.ANDESITE]",
+          "range": "",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": "EXCLUDED",
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:951 (via addBlockReplace template 1005)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-090",
+      "rule_group": "andesite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "minecraft:stone[BlockStone.ANDESITE_SMOOTH]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:958 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-091",
+      "rule_group": "andesite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "minecraft:stone[BlockStone.ANDESITE_SMOOTH]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:958 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-092",
+      "rule_group": "andesite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.ANDESITE_SMOOTH]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:958 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-093",
+      "rule_group": "andesite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.ANDESITE_SMOOTH]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "minecraft:stone[BlockStone.ANDESITE]",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:958 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-094",
+      "rule_group": "andesite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "block replace (silk touch excluded): breaking yields the replacement block",
+      "match_blocks": "minecraft:stone[BlockStone.ANDESITE_SMOOTH]",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "minecraft:stone[BlockStone.ANDESITE]",
+          "range": "",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": "EXCLUDED",
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:959 (via addBlockReplace template 1005)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-095",
+      "rule_group": "andesite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.ANDESITE]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:964 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-096",
+      "rule_group": "andesite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.ANDESITE]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:964 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-097",
+      "rule_group": "andesite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.ANDESITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:964 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-098",
+      "rule_group": "andesite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.ANDESITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.ANDESITE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.ANDESITE]",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:964 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-099",
+      "rule_group": "andesite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[andesite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "block replace (silk touch excluded): breaking yields the replacement block",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.ANDESITE]",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.ANDESITE]",
+          "range": "",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": "EXCLUDED",
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:965 (via addBlockReplace template 1005)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-100",
+      "rule_group": "granite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "minecraft:stone[BlockStone.GRANITE]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:976 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-101",
+      "rule_group": "granite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "minecraft:stone[BlockStone.GRANITE]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:976 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-102",
+      "rule_group": "granite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.GRANITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:976 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-103",
+      "rule_group": "granite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.GRANITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.GRANITE]",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:976 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-104",
+      "rule_group": "granite",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "block replace (silk touch excluded): breaking yields the replacement block",
+      "match_blocks": "minecraft:stone[BlockStone.GRANITE]",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.GRANITE]",
+          "range": "",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": "EXCLUDED",
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:977 (via addBlockReplace template 1005)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-105",
+      "rule_group": "granite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "minecraft:stone[BlockStone.GRANITE_SMOOTH]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:984 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-106",
+      "rule_group": "granite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "minecraft:stone[BlockStone.GRANITE_SMOOTH]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:984 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-107",
+      "rule_group": "granite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.GRANITE_SMOOTH]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:984 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-108",
+      "rule_group": "granite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "minecraft:stone[BlockStone.GRANITE_SMOOTH]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "minecraft:stone[BlockStone.GRANITE]",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:984 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-109",
+      "rule_group": "granite_smooth",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_smooth]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "block replace (silk touch excluded): breaking yields the replacement block",
+      "match_blocks": "minecraft:stone[BlockStone.GRANITE_SMOOTH]",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "minecraft:stone[BlockStone.GRANITE]",
+          "range": "",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": "EXCLUDED",
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:985 (via addBlockReplace template 1005)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-110",
+      "rule_group": "granite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.GRANITE]",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:990 (via addRockDrops template 1025)",
+      "proposed_modern": "GLM with explosion condition (minecraft:survives_explosion inverse / custom pyrotech:explosion_source) gated by server config reduce_explosion_drops; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-111",
+      "rule_group": "granite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.GRANITE]",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:990 (via addRockDrops template 1040)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-112",
+      "rule_group": "granite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.GRANITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "WHITELIST pyrotech:crude_pickaxe[*]",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:990 (via addRockDrops template 1054)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-113",
+      "rule_group": "granite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.GRANITE]",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST pickaxe;2;-1",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:rock[BlockRock.GRANITE]",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.GRANITE]",
+          "range": "",
+          "weight": "1 (default)",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:990 (via addRockDrops template 1071)",
+      "proposed_modern": "GLM + custom condition pyrotech:tool_action_tier (tool type via ToolAction / tag, harvest tier range via data-driven tier ordering); replaces original drops",
+      "status": "not_started",
+      "semantics_note": "BLACKLIST tool;min;max = rule applies when the held item is NOT a <tool> with harvest level in [min,max]; i.e. weaker tools / non-tools"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-114",
+      "rule_group": "granite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "block replace (silk touch excluded): breaking yields the replacement block",
+      "match_blocks": "pyrotech:cobblestone[BlockCobblestone.GRANITE]",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "pyrotech:cobblestone[BlockCobblestone.GRANITE]",
+          "range": "",
+          "weight": "1",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": "EXCLUDED",
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:991 (via addBlockReplace template 1005)",
+      "proposed_modern": "Global Loot Modifier (weighted_add / replace) with block-tag condition; replaces original drops",
+      "status": "not_started",
+      "semantics_note": ""
+    }
+  ],
+  "templates": [
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-041",
+      "rule_group": "granite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "",
+      "match_blocks": "matchBlock",
+      "harvester_type": "ANY",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:1005",
+      "proposed_modern": "",
+      "status": "not_started"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-042",
+      "rule_group": "granite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": true,
+      "comment": "Explosion",
+      "match_blocks": "matchBlock",
+      "harvester_type": "EXPLOSION",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "9",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "rock",
+          "range": "range(1)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:1025",
+      "proposed_modern": "",
+      "status": "not_started"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-043",
+      "rule_group": "granite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Non-Player",
+      "match_blocks": "matchBlock",
+      "harvester_type": "NON_PLAYER",
+      "main_hand": "",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "rock",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:1040",
+      "proposed_modern": "",
+      "status": "not_started"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-044",
+      "rule_group": "granite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Crude Pickaxe / Drops rocks",
+      "match_blocks": "matchBlock",
+      "harvester_type": "PLAYER",
+      "main_hand": " new String[]{ item(ItemCrudePickaxe.NAME, OreDictionary.WILDCARD_VALUE",
+      "replace_strategy": "REPLACE_ALL (Dropt default)",
+      "drops": [
+        {
+          "items": "rock",
+          "range": "range(2, 4)",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:1054",
+      "proposed_modern": "",
+      "status": "not_started"
+    },
+    {
+      "drop_count": "range(1) (Dropt default)",
+      "drop_strategy": "REPEAT (Dropt default)",
+      "id": "DRT-045",
+      "rule_group": "granite_cobbled",
+      "config_toggle": "plugin.Dropt.cfg ENABLED_RULES[granite_cobbled]",
+      "only_when_REDUCE_EXPLOSION_DROPS": false,
+      "comment": "Flint / Bone / Stone Pickaxe / Drops rocks",
+      "match_blocks": "matchBlock",
+      "harvester_type": "PLAYER",
+      "main_hand": "BLACKLIST \"pickaxe;2;-1\"",
+      "replace_strategy": "REPLACE_ALL_IF_SELECTED",
+      "drops": [
+        {
+          "items": "rock",
+          "range": "range(3, 6)",
+          "weight": "4",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        },
+        {
+          "items": "(nothing)",
+          "range": "",
+          "weight": "",
+          "weight_per_fortune": "",
+          "count_per_fortune": "",
+          "silktouch": false,
+          "xp": false
+        }
+      ],
+      "features_used": [
+        "matchHarvester",
+        "replaceStrategy"
+      ],
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/plugin/dropt/plugin/dropt/PluginDropt.java:1071",
+      "proposed_modern": "",
+      "status": "not_started"
+    }
+  ],
+  "rule_toggle_keys": [
+    "grass_tall",
+    "dirt",
+    "grass",
+    "sand",
+    "sand_red",
+    "gravel",
+    "clay",
+    "ore_coal",
+    "ore_fossil",
+    "sandstone",
+    "sandstone_red",
+    "limestone",
+    "limestone_cobbled",
+    "stone",
+    "cobblestone",
+    "diorite",
+    "diorite_smooth",
+    "diorite_cobbled",
+    "andesite",
+    "andesite_smooth",
+    "andesite_cobbled",
+    "granite",
+    "granite_smooth",
+    "granite_cobbled",
+    "netherrack",
+    "mud"
+  ]
+}

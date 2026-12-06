@@ -1,0 +1,8 @@
+{
+  "__comment": "GameTest fixture (dev runs only): a crude recipe that opts out of inheritance (D-35).",
+  "type": "pyrotech:crude_drying",
+  "ingredient": { "item": "minecraft:vine" },
+  "result": { "item": "minecraft:paper" },
+  "time": 40,
+  "inherit": false
+}

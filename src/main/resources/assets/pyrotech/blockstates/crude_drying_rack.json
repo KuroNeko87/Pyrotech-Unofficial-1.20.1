@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "pyrotech:block/crude_drying_rack"
+    },
+    "facing=west": {
+      "model": "pyrotech:block/crude_drying_rack",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "pyrotech:block/crude_drying_rack",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "pyrotech:block/crude_drying_rack",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "_note": "Pinned sources inspected during M0 (2026-12-03). 'commit' = HEAD of the cloned branch. Versions read from each repo's gradle.properties / mods.toml. Maven coordinates must be re-verified on the build machine (mod mavens are unreachable from the audit sandbox).",
+  "targets": [
+    {
+      "id": "TGT-FORGE",
+      "mod": "Minecraft Forge",
+      "mod_id": "forge",
+      "version": "47.x (1.20.1); tag list from MinecraftForge 1.20.1 Tags.java",
+      "license": "LGPL-2.1",
+      "role": "platform"
+    },
+    {
+      "id": "TGT-JEI",
+      "mod": "Just Enough Items",
+      "mod_id": "jei",
+      "branch": "1.20.1",
+      "version": "15.x (specificationVersion 15.75.0, Forge 47.4.23)",
+      "license": "MIT",
+      "integration_points": [
+        "@JeiPlugin IModPlugin",
+        "IRecipeCategory<T> per Pyrotech RecipeType",
+        "registerRecipeCatalysts (device blocks)",
+        "IRecipeManagerPlugin not needed: recipes pulled from RecipeManager at registerRecipes"
+      ],
+      "notes": "The repo's '1.20' branch is actually 1.20.6 (Forge 50.x) - do NOT use it; pin 1.20.1 branch."
+    },
+    {
+      "id": "TGT-JADE",
+      "mod": "Jade",
+      "mod_id": "jade",
+      "branch": "1.20-forge",
+      "version": "11.13.3 (Forge 47.1.0)",
+      "license": "CC BY-NC-SA 4.0 (code)",
+      "integration_points": [
+        "@WailaPlugin IWailaPlugin",
+        "IBlockComponentProvider (client)",
+        "IServerDataProvider<BlockAccessor> for server-only state (progress, fuel, fluids)"
+      ],
+      "notes": "Compile-only API use; do not copy code (NC-SA)."
+    },
+    {
+      "id": "TGT-TOP",
+      "mod": "The One Probe",
+      "mod_id": "theoneprobe",
+      "branch": "1.20",
+      "version": "1.20.1-10.0.5",
+      "license": "MIT",
+      "integration_points": [
+        "InterModComms 'getTheOneProbe' Function<ITheOneProbe,Void>",
+        "IProbeInfoProvider"
+      ]
+    },
+    {
+      "id": "TGT-PATCHOULI",
+      "mod": "Patchouli",
+      "mod_id": "patchouli",
+      "branch": "1.20.1",
+      "version": "1.20.1-86 (build_number=86)",
+      "license": "CC BY-NC-SA 3.0",
+      "integration_points": [
+        "data/pyrotech/patchouli_books/<book>/book.json",
+        "assets/pyrotech/patchouli_books/<book>/<lang>/{categories,entries,templates} (use_resource_pack=true)",
+        "IComponentProcessor for recipe-driven pages (resolve actual RecipeManager recipes)"
+      ],
+      "notes": "Original used Patchouli 1.0-20 with 26 custom processors; most recipe-page processors must be rewritten against 1.20 IVariableProvider API."
+    },
+    {
+      "id": "TGT-CT",
+      "mod": "CraftTweaker",
+      "mod_id": "crafttweaker",
+      "branch": "1.20.1",
+      "version": "14.0.x",
+      "license": "MIT",
+      "integration_points": [
+        "@ZenRegister IRecipeManager<T> per Pyrotech RecipeType (inherits addJsonRecipe/remove/removeByName)",
+        "IRecipeHandler<T> for dump/replacement/'/ct recipes'",
+        "@ZenCodeType expansions/builders for complex types",
+        "ActionAddRecipe / IRuntimeAction for non-recipe registries (fuels, materials)"
+      ]
+    },
+    {
+      "id": "TGT-KUBEJS",
+      "mod": "KubeJS",
+      "mod_id": "kubejs",
+      "branch": "2001",
+      "version": "2001.6.5 (Forge 47.1.81)",
+      "license": "LGPL-3.0",
+      "integration_points": [
+        "KubeJSPlugin.registerRecipeSchemas(RegisterRecipeSchemasEvent) - RecipeSchema per serializer",
+        "registerBindings for a 'Pyrotech' helper (materials/fuels)",
+        "ServerEvents.recipes / tags already generic; custom server events for data registries"
+      ],
+      "notes": "Plugin declared via kubejs.plugins.txt in resources."
+    },
+    {
+      "id": "TGT-SS",
+      "mod": "Serene Seasons",
+      "mod_id": "sereneseasons",
+      "branch": "1.20.1",
+      "version": "9.x for 1.20.1 (Forge 47.3.33, GlitchCore 0.0.1.1)",
+      "license": "All rights reserved (compile against API only)",
+      "integration_points": [
+        "SeasonHelper.getSeasonState(level)",
+        "crop fertility tags sereneseasons:{spring,summer,autumn,winter,year_round}_crops (blocks+items)",
+        "greenhouse_glass block tag",
+        "MixinBlockStateBase cancels BlockStateBase#randomTick on infertile crops"
+      ],
+      "notes": "Mulched farmland must drive crop growth through BlockState#randomTick (not Block#randomTick direct calls) so SS's mixin still applies; never bypass fertility."
+    },
+    {
+      "id": "TGT-TAN",
+      "mod": "Tough As Nails",
+      "mod_id": "toughasnails",
+      "branch": "TAN-1.20.2-9.1.x (closest public source; 1.20.1 build 9.2.0.171 source not on GitHub)",
+      "version": "target jar ToughAsNails-forge-1.20.1-9.2.0.171 (CurseForge file 5815863)",
+      "license": "All rights reserved (compile against API only)",
+      "integration_points": [
+        "block tags toughasnails:heating_blocks / cooling_blocks",
+        "TemperatureHelper.registerProximityBlockModifier(IProximityBlockModifier) - state-aware (lit/unlit)",
+        "thirst API ThirstHelper / WaterType; drink item tags (hydration/thirst/poison_chance)"
+      ],
+      "notes": "API signatures must be re-verified against the 9.2.0.171 jar (user to place jar in libs/ or resolve via CurseMaven)."
+    },
+    {
+      "id": "TGT-LSO",
+      "mod": "Legendary Survival Overhaul",
+      "mod_id": "legendarysurvivaloverhaul",
+      "branch": "1.20.1",
+      "version": "2.4.7 (Forge 47.4.0)",
+      "license": "see repo (Forge-style template header)",
+      "integration_points": [
+        "datapack JSON: data/<ns>/legendarysurvivaloverhaul/temperature/blocks/*.json ({temperature, properties{lit:true}})",
+        "thirst/blocks, thirst/consumables, temperature/consumables",
+        "ThirstUtil hydration enum NBT tag 'legendarysurvivaloverhaul:HydrationPurity'"
+      ],
+      "notes": "Fully datapack-driven - prefer shipping conditional (forge:mod_loaded) data files over Java."
+    },
+    {
+      "id": "TGT-THIRST",
+      "mod": "Thirst Was Taken",
+      "mod_id": "thirst",
+      "branch": "1.20.1",
+      "version": "1.20.1-1.3.15",
+      "license": "see repo",
+      "integration_points": [
+        "dev.ghen.thirst.content.purity.WaterPurity: addContainer(ContainerWithPurity), getPurity/addPurity for ItemStack AND FluidStack",
+        "ThirstHelper API"
+      ],
+      "notes": "Purity lives in stack NBT; tanks/faucets/buckets must preserve FluidStack tags when transferring."
+    },
+    {
+      "id": "TGT-CS",
+      "mod": "Cold Sweat",
+      "mod_id": "cold_sweat",
+      "branch": "1.20.1-FG",
+      "version": "2.4.5",
+      "license": "GPL-3.0 (compile-only API use; no code copied)",
+      "integration_points": [
+        "BlockTempRegisterEvent -> BlockTemp subclass with isValid(level,pos,state) for lit-state gating and getTemperature/maxEffect/range",
+        "data/<ns>/cold_sweat/... JSON configs"
+      ],
+      "notes": "FurnaceBlockTemp is the model to follow (only active when LIT)."
+    },
+    {
+      "id": "TGT-CREATE",
+      "mod": "Create",
+      "mod_id": "create",
+      "branch": "mc1.20.1/dev",
+      "version": "6.0.8 (Forge 47.1.33; Ponder 1.0.91 net.createmod.ponder; Flywheel 1.0.6; Registrate MC1.20-1.3.3)",
+      "license": "MIT code / ARR assets",
+      "integration_points": [
+        "Forge IItemHandler/IFluidHandler capabilities (funnels, chutes, arms, pipes work automatically)",
+        "Ponder: PonderPlugin + PonderSceneRegistrationHelper (net.createmod.ponder.api)",
+        "Kinetics: KineticBlockEntity / BlockStressValues (hard dependency -> must live in isolated compat block)",
+        "Create recipe types (milling, crushing, mixing) for explicit cross-mod recipes"
+      ],
+      "notes": "Create 6 split Ponder into a separate library; Ponder scenes need Ponder (bundled with Create)."
+    },
+    {
+      "id": "TGT-FD",
+      "mod": "Farmer's Delight",
+      "mod_id": "farmersdelight",
+      "branch": "1.20",
+      "version": "1.3.4 for 1.20.1 (Forge 47.1.3)",
+      "license": "MIT code",
+      "integration_points": [
+        "farmersdelight:cutting (CuttingBoardRecipe: ingredients, tool Ingredient, results w/ chance, sound)",
+        "farmersdelight:cooking",
+        "ForgeTags (verified): forge:tools/knives, forge:crops/*, forge:dough/wheat, forge:grain/wheat, forge:milk, forge:storage_blocks/straw; item farmersdelight:straw",
+        "ModTags: farmersdelight:heat_sources / heat_conductors (block tags; Cooking Pot / Skillet heat) - candidate for lit Pyrotech campfire/machines",
+        "rich_soil / organic_compost blocks; farmersdelight:unaffected_by_rich_soil"
+      ]
+    },
+    {
+      "id": "TGT-GAMESTAGES",
+      "mod": "Game Stages",
+      "mod_id": "gamestages",
+      "version": "GameStages-Forge-1.20.1-15.0.2 exists (Darkhax)",
+      "license": "LGPL-2.1",
+      "notes": "Original used Stages restrictions on 13 devices + bellows; 1.20.1 port exists - decision D-07."
+    }
+  ]
+}

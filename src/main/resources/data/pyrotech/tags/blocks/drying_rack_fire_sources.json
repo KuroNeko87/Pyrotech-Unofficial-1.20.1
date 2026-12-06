@@ -1,0 +1,7 @@
+{
+  "__comment": "Blocks that give a drying rack its fire-source bonus (1.12: Blocks.FIRE). DECISION_LOG D-28.",
+  "replace": false,
+  "values": [
+    "#minecraft:fire"
+  ]
+}

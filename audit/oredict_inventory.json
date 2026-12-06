@@ -1,0 +1,1785 @@
+[
+  {
+    "id": "ORE-<dynamic:ore*->nugget*>",
+    "oredict_key": "<dynamic:ore*->nugget*>",
+    "proposed_modern": "(dynamic lookup – replace with data-driven material registry + tag templates)",
+    "mapping_basis": "dynamic",
+    "tag_status": "n/a",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/CompatInitializerOre.java:53"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-blockCharcoal",
+    "oredict_key": "blockCharcoal",
+    "proposed_modern": "pyrotech:storage_blocks/charcoal",
+    "mapping_basis": "explicit",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:charcoal_block"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:64",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/AnvilGraniteRecipesAdd.java:512",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/SoakingPotRecipesAdd.java:135"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 3,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-blockFuelCoke",
+    "oredict_key": "blockFuelCoke",
+    "proposed_modern": "forge:storage_blocks/coal_coke",
+    "mapping_basis": "explicit",
+    "tag_status": "community convention (material sub-tag; populated by metal mods, not pinned here)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:coal_coke_block"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:140",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/AnvilGraniteRecipesAdd.java:503"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-blockGlass",
+    "oredict_key": "blockGlass",
+    "proposed_modern": "forge:glass",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:refractory_glass",
+          "pyrotech:slag_glass"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:148",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/refractory_glass.json",
+      "recipes/storage/stone_tank.json"
+    ],
+    "config_refs": [],
+    "n_refs": 3,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-blockGlassColorless",
+    "oredict_key": "blockGlassColorless",
+    "proposed_modern": "forge:glass/colorless",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/ignition/lamp_oil.json"
+    ],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-blockWool",
+    "oredict_key": "blockWool",
+    "proposed_modern": "minecraft:wool",
+    "mapping_basis": "explicit",
+    "tag_status": "vanilla 1.20.1 tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/saddle.json",
+      "recipes/storage/bag_simple.json"
+    ],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-cobblestone",
+    "oredict_key": "cobblestone",
+    "proposed_modern": "forge:cobblestone",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:cobblestone:<BlockCobblestone.ANDESITE>",
+          "pyrotech:cobblestone:<BlockCobblestone.DIORITE>",
+          "pyrotech:cobblestone:<BlockCobblestone.GRANITE>",
+          "pyrotech:cobblestone:<BlockCobblestone.LIMESTONE>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:68",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickCrucibleRecipesAdd.java:50"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-cobblestoneAndesite",
+    "oredict_key": "cobblestoneAndesite",
+    "proposed_modern": "pyrotech:cobblestone/andesite",
+    "mapping_basis": "explicit",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:cobblestone:<BlockCobblestone.ANDESITE>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:75",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/PitKilnRecipesAdd.java:134"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-cobblestoneDiorite",
+    "oredict_key": "cobblestoneDiorite",
+    "proposed_modern": "pyrotech:cobblestone/diorite",
+    "mapping_basis": "explicit",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:cobblestone:<BlockCobblestone.DIORITE>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:79",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/PitKilnRecipesAdd.java:158"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-cobblestoneGranite",
+    "oredict_key": "cobblestoneGranite",
+    "proposed_modern": "pyrotech:cobblestone/granite",
+    "mapping_basis": "explicit",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:cobblestone:<BlockCobblestone.GRANITE>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:83",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/PitKilnRecipesAdd.java:146"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-cobblestoneLimestone",
+    "oredict_key": "cobblestoneLimestone",
+    "proposed_modern": "forge:cobblestone/limestone",
+    "mapping_basis": "explicit",
+    "tag_status": "UNVERIFIED – needs review",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:cobblestone:<BlockCobblestone.LIMESTONE>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:87",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/PitKilnRecipesAdd.java:170"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-cropWheat",
+    "oredict_key": "cropWheat",
+    "proposed_modern": "forge:crops/wheat",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/AnvilGraniteRecipesAdd.java:31",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/CrudeDryingRackRecipesAdd.java:20"
+    ],
+    "json_recipe_refs": [
+      "recipes/shearing_wheat.json"
+    ],
+    "config_refs": [],
+    "n_refs": 3,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-dirt",
+    "oredict_key": "dirt",
+    "proposed_modern": "minecraft:dirt",
+    "mapping_basis": "explicit",
+    "tag_status": "vanilla 1.20.1 tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/SoakingPotRecipesAdd.java:145"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-dustFlint",
+    "oredict_key": "dustFlint",
+    "proposed_modern": "pyrotech:dusts/flint",
+    "mapping_basis": "explicit",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "\"pyrotech:material:31\" // dust_flint"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:165",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/SoakingPotRecipesAdd.java:174"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-dustLimestone",
+    "oredict_key": "dustLimestone",
+    "proposed_modern": "forge:dusts/limestone",
+    "mapping_basis": "explicit",
+    "tag_status": "UNVERIFIED – needs review",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "\"pyrotech:material:28\" // dust_limestone"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:157",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/StoneKilnRecipesAdd.java:70"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-dustWheat",
+    "oredict_key": "dustWheat",
+    "proposed_modern": "forge:flour/wheat",
+    "mapping_basis": "explicit",
+    "tag_status": "community convention (defined/used by Create/FD/other pinned integrations)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:material:<ItemMaterial.FLOUR>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:39",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/SoakingPotRecipesAdd.java:38"
+    ],
+    "json_recipe_refs": [
+      "recipes/cake.json",
+      "recipes/dough.json"
+    ],
+    "config_refs": [],
+    "n_refs": 6,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-egg",
+    "oredict_key": "egg",
+    "proposed_modern": "forge:eggs",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/cake.json"
+    ],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-feather",
+    "oredict_key": "feather",
+    "proposed_modern": "forge:feathers",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/hunting/fletching.json"
+    ],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-foodDough",
+    "oredict_key": "foodDough",
+    "proposed_modern": "forge:dough/wheat",
+    "mapping_basis": "explicit",
+    "tag_status": "community convention (defined/used by Create/FD/other pinned integrations)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:material:<ItemMaterial.DOUGH>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:43",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/bread_dough.json",
+      "recipes/cookie_dough.json"
+    ],
+    "config_refs": [],
+    "n_refs": 6,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-fuelCoke",
+    "oredict_key": "fuelCoke",
+    "proposed_modern": "forge:coal_coke",
+    "mapping_basis": "explicit",
+    "tag_status": "UNVERIFIED – needs review",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:material:<ItemMaterial.COAL_COKE>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:136",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/MechanicalCompactingBinRecipesAdd.java:53"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-hideScrapeable",
+    "oredict_key": "hideScrapeable",
+    "proposed_modern": "pyrotech:hide_scrapeable",
+    "mapping_basis": "fallback-pyrotech-tag",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:pelt_cow",
+          "pyrotech:pelt_horse",
+          "pyrotech:pelt_mooshroom",
+          "pyrotech:pelt_polar_bear",
+          "pyrotech:pelt_sheep_black",
+          "pyrotech:pelt_sheep_blue",
+          "pyrotech:pelt_sheep_blue_light",
+          "pyrotech:pelt_sheep_brown",
+          "pyrotech:pelt_sheep_cyan",
+          "pyrotech:pelt_sheep_gray",
+          "pyrotech:pelt_sheep_gray_light",
+          "pyrotech:pelt_sheep_green",
+          "pyrotech:pelt_sheep_lime",
+          "pyrotech:pelt_sheep_magenta",
+          "pyrotech:pelt_sheep_orange",
+          "pyrotech:pelt_sheep_pink",
+          "pyrotech:pelt_sheep_purple",
+          "pyrotech:pelt_sheep_red",
+          "pyrotech:pelt_sheep_white",
+          "pyrotech:pelt_sheep_yellow",
+          "pyrotech:hide_pig",
+          "pyrotech:hide_sheep_sheared",
+          "pyrotech:hide_llama",
+          "pyrotech:pelt_llama_white",
+          "pyrotech:pelt_llama_creamy",
+          "pyrotech:pelt_llama_gray",
+          "pyrotech:pelt_llama_brown",
+          "pyrotech:pelt_wolf"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:221",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/hunting/scraping_pelt.json",
+      "recipes/hunting/scraping_pelt_shard.json"
+    ],
+    "config_refs": [],
+    "n_refs": 3,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-hideSmallScrapeable",
+    "oredict_key": "hideSmallScrapeable",
+    "proposed_modern": "pyrotech:hide_small_scrapeable",
+    "mapping_basis": "fallback-pyrotech-tag",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:pelt_bat",
+          "minecraft:rabbit_hide"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:252",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/hunting/scraping_pelt_small.json",
+      "recipes/hunting/scraping_pelt_small_shard.json"
+    ],
+    "config_refs": [],
+    "n_refs": 3,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-ingotGold",
+    "oredict_key": "ingotGold",
+    "proposed_modern": "forge:ingots/gold",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/gold_hammer.json"
+    ],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-ingotIron",
+    "oredict_key": "ingotIron",
+    "proposed_modern": "forge:ingots/iron",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/chest.json",
+      "recipes/crafting_table_template.json",
+      "recipes/furnace_core.json",
+      "recipes/iron_hammer.json",
+      "recipes/tech/basic/anvil_iron_plated.json",
+      "recipes/tech/basic/anvil_obsidian.json",
+      "recipes/tech/machine/brick_crucible.json",
+      "recipes/tech/machine/brick_kiln.json",
+      "recipes/tech/machine/brick_oven.json",
+      "recipes/tech/machine/brick_sawmill.json",
+      "recipes/tech/machine/sawmill_blade_diamond.json",
+      "recipes/tech/machine/sawmill_blade_gold.json",
+      "recipes/tech/machine/sawmill_blade_iron.json",
+      "recipes/tech/machine/sawmill_blade_obsidian.json"
+    ],
+    "config_refs": [],
+    "n_refs": 14,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-kitRepairLeather",
+    "oredict_key": "kitRepairLeather",
+    "proposed_modern": "pyrotech:kit_repair_leather",
+    "mapping_basis": "fallback-pyrotech-tag",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:leather_repair_kit:*",
+          "pyrotech:leather_durable_repair_kit:*"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:272",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/hunting/leather_repair_boots.json",
+      "recipes/hunting/leather_repair_chestplate.json",
+      "recipes/hunting/leather_repair_helmet.json",
+      "recipes/hunting/leather_repair_leggings.json"
+    ],
+    "config_refs": [],
+    "n_refs": 5,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-leather",
+    "oredict_key": "leather",
+    "proposed_modern": "forge:leather",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/SoakingPotRecipesAdd.java:68"
+    ],
+    "json_recipe_refs": [
+      "recipes/leather_sheet.json"
+    ],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-leatherDurable",
+    "oredict_key": "leatherDurable",
+    "proposed_modern": "pyrotech:leather_durable",
+    "mapping_basis": "fallback-pyrotech-tag",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:material:<ItemMaterial.LEATHER_DURABLE>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:268",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/leather_durable_sheet.json"
+    ],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-logWood",
+    "oredict_key": "logWood",
+    "proposed_modern": "minecraft:logs",
+    "mapping_basis": "explicit",
+    "tag_status": "vanilla 1.20.1 tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/tile/TileKilnPit.java:632",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/storage/tile/TileWoodRack.java:321",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/storage/tile/TileWoodRack.java:377",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/CompatInitializerWood.java:64"
+    ],
+    "json_recipe_refs": [
+      "recipes/log_pile.json",
+      "recipes/storage/wood_rack.json",
+      "recipes/tech/basic/chopping_block.json",
+      "recipes/tech/basic/compost_bin.json",
+      "recipes/tech/basic/tanning_rack.json",
+      "recipes/tech/basic/worktable.json"
+    ],
+    "config_refs": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/ModuleTechBasicConfig.java:1337"
+    ],
+    "n_refs": 11,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-milk",
+    "oredict_key": "milk",
+    "proposed_modern": "forge:milk",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "minecraft:milk_bucket",
+          "pyrotech:bucket_wood:1",
+          "pyrotech:bucket_clay:1",
+          "pyrotech:bucket_stone:1"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:193",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/cake.json",
+      "recipes/tech/basic/marshmallow.json"
+    ],
+    "config_refs": [],
+    "n_refs": 3,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-nuggetGold",
+    "oredict_key": "nuggetGold",
+    "proposed_modern": "forge:nuggets/gold",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/AnvilGraniteRecipesAdd.java:115"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-nuggetIron",
+    "oredict_key": "nuggetIron",
+    "proposed_modern": "forge:nuggets/iron",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/AnvilGraniteRecipesAdd.java:97"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreAluminum",
+    "oredict_key": "oreAluminum",
+    "proposed_modern": "forge:ores/aluminum",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (defined/used by Create/FD/other pinned integrations)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreArdite",
+    "oredict_key": "oreArdite",
+    "proposed_modern": "forge:ores/ardite",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (material sub-tag; populated by metal mods, not pinned here)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreCobalt",
+    "oredict_key": "oreCobalt",
+    "proposed_modern": "forge:ores/cobalt",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (material sub-tag; populated by metal mods, not pinned here)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreCopper",
+    "oredict_key": "oreCopper",
+    "proposed_modern": "forge:ores/copper",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreGold",
+    "oredict_key": "oreGold",
+    "proposed_modern": "forge:ores/gold",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreIridium",
+    "oredict_key": "oreIridium",
+    "proposed_modern": "forge:ores/iridium",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (material sub-tag; populated by metal mods, not pinned here)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreIron",
+    "oredict_key": "oreIron",
+    "proposed_modern": "forge:ores/iron",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreLead",
+    "oredict_key": "oreLead",
+    "proposed_modern": "forge:ores/lead",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (defined/used by Create/FD/other pinned integrations)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreMithril",
+    "oredict_key": "oreMithril",
+    "proposed_modern": "forge:ores/mithril",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (material sub-tag; populated by metal mods, not pinned here)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreNetherCoal",
+    "oredict_key": "oreNetherCoal",
+    "proposed_modern": "forge:ores/nether_coal",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (material sub-tag; populated by metal mods, not pinned here)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:dense_nether_coal_ore"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:144",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreNickel",
+    "oredict_key": "oreNickel",
+    "proposed_modern": "forge:ores/nickel",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (defined/used by Create/FD/other pinned integrations)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreOctine",
+    "oredict_key": "oreOctine",
+    "proposed_modern": "forge:ores/octine",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (material sub-tag; populated by metal mods, not pinned here)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreOsmium",
+    "oredict_key": "oreOsmium",
+    "proposed_modern": "forge:ores/osmium",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (defined/used by Create/FD/other pinned integrations)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-orePlatinum",
+    "oredict_key": "orePlatinum",
+    "proposed_modern": "forge:ores/platinum",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (defined/used by Create/FD/other pinned integrations)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreSilver",
+    "oredict_key": "oreSilver",
+    "proposed_modern": "forge:ores/silver",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (defined/used by Create/FD/other pinned integrations)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreSyrmorite",
+    "oredict_key": "oreSyrmorite",
+    "proposed_modern": "forge:ores/syrmorite",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (material sub-tag; populated by metal mods, not pinned here)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreTin",
+    "oredict_key": "oreTin",
+    "proposed_modern": "forge:ores/tin",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (defined/used by Create/FD/other pinned integrations)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-oreUranium",
+    "oredict_key": "oreUranium",
+    "proposed_modern": "forge:ores/uranium",
+    "mapping_basis": "prefix-rule",
+    "tag_status": "community convention (defined/used by Create/FD/other pinned integrations)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [
+      "CFG-CORE-ORE_COMPAT.OREDICT_COLOR_MAP"
+    ],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-plankWood",
+    "oredict_key": "plankWood",
+    "proposed_modern": "minecraft:planks",
+    "mapping_basis": "explicit",
+    "tag_status": "vanilla 1.20.1 tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/SoakingPotRecipesAdd.java:246",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/CompatInitializerWood.java:67",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/CompatInitializerWood.java:85"
+    ],
+    "json_recipe_refs": [
+      "recipes/bucket/bucket_wood.json",
+      "recipes/chest.json",
+      "recipes/crafting_table.json",
+      "recipes/hunting/butchers_block.json",
+      "recipes/storage/crate.json",
+      "recipes/storage/shelf.json",
+      "recipes/tech/basic/compacting_bin.json",
+      "recipes/tech/machine/cog_wood.json"
+    ],
+    "config_refs": [],
+    "n_refs": 11,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-rock",
+    "oredict_key": "rock",
+    "proposed_modern": "pyrotech:rocks",
+    "mapping_basis": "explicit",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:rock:<BlockRock.STONE>",
+          "pyrotech:rock:<BlockRock.DIORITE>",
+          "pyrotech:rock:<BlockRock.GRANITE>",
+          "pyrotech:rock:<BlockRock.ANDESITE>",
+          "pyrotech:rock:<BlockRock.SANDSTONE>",
+          "pyrotech:rock:<BlockRock.LIMESTONE>",
+          "pyrotech:rock:<BlockRock.SANDSTONE_RED>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:169",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/crude_hammer.json",
+      "recipes/crude_spear.json",
+      "recipes/ignition/flint_and_tinder.json",
+      "recipes/tech/machine/cog_stone.json",
+      "recipes/tool/crude_axe.json",
+      "recipes/tool/crude_fishing_rod.json",
+      "recipes/tool/crude_hoe.json",
+      "recipes/tool/crude_pickaxe.json",
+      "recipes/tool/crude_shovel.json"
+    ],
+    "config_refs": [],
+    "n_refs": 10,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-rockLimestone",
+    "oredict_key": "rockLimestone",
+    "proposed_modern": "pyrotech:rock_limestone",
+    "mapping_basis": "fallback-pyrotech-tag",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:rock:<BlockRock.LIMESTONE>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:179",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/AnvilGraniteRecipesAdd.java:250"
+    ],
+    "json_recipe_refs": [
+      "recipes/cobbled_limestone.json"
+    ],
+    "config_refs": [],
+    "n_refs": 3,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-sand",
+    "oredict_key": "sand",
+    "proposed_modern": "forge:sand",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/StoneKilnRecipesAdd.java:81"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-shard",
+    "oredict_key": "shard",
+    "proposed_modern": "pyrotech:shard",
+    "mapping_basis": "fallback-pyrotech-tag",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:material:<ItemMaterial.POTTERY_SHARD>",
+          "pyrotech:material:<ItemMaterial.BONE_SHARD>",
+          "pyrotech:material:<ItemMaterial.FLINT_SHARD>",
+          "pyrotech:material:<ItemMaterial.GLASS_SHARD>",
+          "pyrotech:material:<ItemMaterial.GOLD_SHARD>",
+          "pyrotech:material:<ItemMaterial.DIAMOND_SHARD>",
+          "pyrotech:material:<ItemMaterial.IRON_SHARD>",
+          "pyrotech:material:<ItemMaterial.OBSIDIAN_SHARD>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:257",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/hunting/scraping_pelt_shard.json",
+      "recipes/hunting/scraping_pelt_small_shard.json"
+    ],
+    "config_refs": [],
+    "n_refs": 3,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-slabWood",
+    "oredict_key": "slabWood",
+    "proposed_modern": "minecraft:wooden_slabs",
+    "mapping_basis": "explicit",
+    "tag_status": "vanilla 1.20.1 tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/StoneSawmillRecipesAdd.java:30",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/CompatInitializerWood.java:100"
+    ],
+    "json_recipe_refs": [
+      "recipes/storage/crate.json",
+      "recipes/storage/shelf.json",
+      "recipes/storage/stash.json",
+      "recipes/storage/wood_rack.json",
+      "recipes/tech/basic/compacting_bin.json",
+      "recipes/tech/basic/worktable.json",
+      "recipes/tool/crude_shield.json"
+    ],
+    "config_refs": [],
+    "n_refs": 9,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-stickStone",
+    "oredict_key": "stickStone",
+    "proposed_modern": "pyrotech:rods/stone",
+    "mapping_basis": "explicit",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "\"pyrotech:material:27\" // stick_stone"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:153",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/bow_drill_durable.json",
+      "recipes/ignition/torch_stone.json",
+      "recipes/stone_tool_shaft.json",
+      "recipes/tech/machine/cog_bone.json",
+      "recipes/tech/machine/cog_flint.json",
+      "recipes/tech/machine/cog_stone.json",
+      "recipes/tech/machine/mechanical_bellows.json",
+      "recipes/tool/bone_tool_repair_kit.json",
+      "recipes/tool/flint_tool_repair_kit.json"
+    ],
+    "config_refs": [],
+    "n_refs": 10,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-stickWood",
+    "oredict_key": "stickWood",
+    "proposed_modern": "forge:rods/wooden",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/arrow.json",
+      "recipes/bone_hammer.json",
+      "recipes/bone_spear.json",
+      "recipes/bow.json",
+      "recipes/bow_drill_durable.json",
+      "recipes/bow_drill_durable_stick.json",
+      "recipes/crude_hammer.json",
+      "recipes/crude_spear.json",
+      "recipes/diamond_hammer.json",
+      "recipes/flint_hammer.json",
+      "recipes/flint_spear.json",
+      "recipes/gold_hammer.json",
+      "recipes/hunting/arrow_bone.json",
+      "recipes/hunting/arrow_flint.json",
+      "recipes/ignition/bow_drill.json",
+      "recipes/ignition/matchstick.json",
+      "recipes/ignition/torch_fiber.json",
+      "recipes/iron_hammer.json",
+      "recipes/kindling.json",
+      "recipes/obsidian_hammer.json",
+      "recipes/stone_axe.json",
+      "recipes/stone_hammer.json",
+      "recipes/stone_hoe.json",
+      "recipes/stone_pickaxe.json",
+      "recipes/stone_shovel.json",
+      "recipes/stone_sword.json",
+      "recipes/tech/basic/drying_rack.json",
+      "recipes/tech/basic/drying_rack_crude.json",
+      "recipes/tech/basic/marshmallow_stick.json",
+      "recipes/tech/basic/tanning_rack.json",
+      "recipes/tech/basic/tinder.json",
+      "recipes/tech/machine/cog_wood.json",
+      "recipes/tool/bone_axe.json",
+      "recipes/tool/bone_hoe.json",
+      "recipes/tool/bone_pickaxe.json",
+      "recipes/tool/bone_shovel.json",
+      "recipes/tool/bone_sword.json",
+      "recipes/tool/crude_axe.json",
+      "recipes/tool/crude_fishing_rod.json",
+      "recipes/tool/crude_hoe.json",
+      "recipes/tool/crude_pickaxe.json",
+      "recipes/tool/crude_shovel.json",
+      "recipes/tool/flint_axe.json",
+      "recipes/tool/flint_hoe.json",
+      "recipes/tool/flint_pickaxe.json",
+      "recipes/tool/flint_shovel.json",
+      "recipes/tool/flint_sword.json",
+      "recipes/tool/obsidian_axe.json",
+      "recipes/tool/obsidian_hoe.json",
+      "recipes/tool/obsidian_pickaxe.json",
+      "recipes/tool/obsidian_shovel.json",
+      "recipes/tool/obsidian_sword.json",
+      "recipes/tool/quartz_axe.json",
+      "recipes/tool/quartz_hoe.json",
+      "recipes/tool/quartz_pickaxe.json",
+      "recipes/tool/quartz_shovel.json",
+      "recipes/tool/quartz_sword.json",
+      "recipes/tool/redstone_axe.json",
+      "recipes/tool/redstone_hoe.json",
+      "recipes/tool/redstone_pickaxe.json",
+      "recipes/tool/redstone_shovel.json",
+      "recipes/tool/redstone_sword.json",
+      "recipes/torch_vanilla_coal.json"
+    ],
+    "config_refs": [],
+    "n_refs": 63,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-stone",
+    "oredict_key": "stone",
+    "proposed_modern": "forge:stone",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickCrucibleRecipesAdd.java:43"
+    ],
+    "json_recipe_refs": [
+      "recipes/furnace.json"
+    ],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-stoneAndesite",
+    "oredict_key": "stoneAndesite",
+    "proposed_modern": "<item:minecraft:andesite>",
+    "mapping_basis": "explicit",
+    "tag_status": "direct item (no tag needed)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickCrucibleRecipesAdd.java:44"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-stoneAndesitePolished",
+    "oredict_key": "stoneAndesitePolished",
+    "proposed_modern": "<item:minecraft:polished_andesite>",
+    "mapping_basis": "explicit",
+    "tag_status": "direct item (no tag needed)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickCrucibleRecipesAdd.java:45"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-stoneDiorite",
+    "oredict_key": "stoneDiorite",
+    "proposed_modern": "<item:minecraft:diorite>",
+    "mapping_basis": "explicit",
+    "tag_status": "direct item (no tag needed)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickCrucibleRecipesAdd.java:46"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-stoneDioritePolished",
+    "oredict_key": "stoneDioritePolished",
+    "proposed_modern": "<item:minecraft:polished_diorite>",
+    "mapping_basis": "explicit",
+    "tag_status": "direct item (no tag needed)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickCrucibleRecipesAdd.java:47"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-stoneGranite",
+    "oredict_key": "stoneGranite",
+    "proposed_modern": "<item:minecraft:granite>",
+    "mapping_basis": "explicit",
+    "tag_status": "direct item (no tag needed)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickCrucibleRecipesAdd.java:48"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-stoneGranitePolished",
+    "oredict_key": "stoneGranitePolished",
+    "proposed_modern": "<item:minecraft:polished_granite>",
+    "mapping_basis": "explicit",
+    "tag_status": "direct item (no tag needed)",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickCrucibleRecipesAdd.java:49"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-stoneLimestone",
+    "oredict_key": "stoneLimestone",
+    "proposed_modern": "forge:stone/limestone",
+    "mapping_basis": "explicit",
+    "tag_status": "UNVERIFIED – needs review",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "\"pyrotech:limestone\" // limestone"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:161",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-straw",
+    "oredict_key": "straw",
+    "proposed_modern": "pyrotech:straw",
+    "mapping_basis": "explicit",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:material:<ItemMaterial.STRAW>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:60",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/dried_plant_fibers.json",
+      "recipes/straw_bed.json"
+    ],
+    "config_refs": [],
+    "n_refs": 3,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-string",
+    "oredict_key": "string",
+    "proposed_modern": "forge:string",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/ignition/lamp_oil.json"
+    ],
+    "config_refs": [],
+    "n_refs": 1,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-toolAxe",
+    "oredict_key": "toolAxe",
+    "proposed_modern": "minecraft:axes",
+    "mapping_basis": "explicit",
+    "tag_status": "vanilla 1.20.1 tag",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "minecraft:stone_axe:*",
+          "minecraft:iron_axe:*",
+          "minecraft:golden_axe:*",
+          "minecraft:diamond_axe:*",
+          "pyrotech:crude_axe:*",
+          "pyrotech:flint_axe:*",
+          "pyrotech:bone_axe:*",
+          "pyrotech:obsidian_axe:*",
+          "pyrotech:redstone_axe:*"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:91",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/recipe/ChoppingBlockRecipe.java:41"
+    ],
+    "json_recipe_refs": [
+      "recipes/tech/basic/chopping_block.json"
+    ],
+    "config_refs": [],
+    "n_refs": 3,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-toolHammer",
+    "oredict_key": "toolHammer",
+    "proposed_modern": "pyrotech:tools/hammers",
+    "mapping_basis": "explicit",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:bone_hammer_durable:*",
+          "pyrotech:flint_hammer_durable:*",
+          "pyrotech:bone_hammer:*",
+          "pyrotech:flint_hammer:*",
+          "pyrotech:crude_hammer:*",
+          "pyrotech:diamond_hammer:*",
+          "pyrotech:gold_hammer:*",
+          "pyrotech:iron_hammer:*",
+          "pyrotech:stone_hammer:*",
+          "pyrotech:obsidian_hammer:*"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:47",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/recipe/BoneToolRepairRecipe.java:83",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/recipe/FlintToolRepairRecipe.java:83"
+    ],
+    "json_recipe_refs": [
+      "recipes/tool/bone_axe_durable_repair.json",
+      "recipes/tool/bone_hoe_durable_repair.json",
+      "recipes/tool/bone_pickaxe_durable_repair.json",
+      "recipes/tool/bone_shovel_durable_repair.json",
+      "recipes/tool/flint_axe_durable_repair.json",
+      "recipes/tool/flint_hoe_durable_repair.json",
+      "recipes/tool/flint_pickaxe_durable_repair.json",
+      "recipes/tool/flint_shovel_durable_repair.json"
+    ],
+    "config_refs": [],
+    "n_refs": 11,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-toolHuntersKnife",
+    "oredict_key": "toolHuntersKnife",
+    "proposed_modern": "pyrotech:tools/hunters_knives",
+    "mapping_basis": "explicit",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "pyrotech:flint_hunters_knife:*",
+          "pyrotech:bone_hunters_knife:*",
+          "pyrotech:stone_hunters_knife:*",
+          "pyrotech:iron_hunters_knife:*",
+          "pyrotech:gold_hunters_knife:*",
+          "pyrotech:diamond_hunters_knife:*",
+          "pyrotech:obsidian_hunters_knife:*"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:211",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/recipe/HuntersKnifeShapelessRecipe.java:44",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/recipe/LeatherRepairRecipe.java:74",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/recipe/ScrapingPeltRecipe.java:42"
+    ],
+    "json_recipe_refs": [
+      "recipes/hunting/fletching.json",
+      "recipes/hunting/leather_durable_upgrade_kit.json",
+      "recipes/hunting/leather_repair_boots.json",
+      "recipes/hunting/leather_repair_chestplate.json",
+      "recipes/hunting/leather_repair_helmet.json",
+      "recipes/hunting/leather_repair_leggings.json",
+      "recipes/hunting/scraping_pelt.json",
+      "recipes/hunting/scraping_pelt_small.json",
+      "recipes/leather_cord.json",
+      "recipes/leather_durable_cord.json",
+      "recipes/leather_durable_sheet.json",
+      "recipes/leather_durable_strap.json",
+      "recipes/leather_sheet.json",
+      "recipes/leather_strap.json",
+      "recipes/leather_strap_from_leather_small.json"
+    ],
+    "config_refs": [],
+    "n_refs": 19,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-toolSharp",
+    "oredict_key": "toolSharp",
+    "proposed_modern": "pyrotech:tools/sharp",
+    "mapping_basis": "explicit",
+    "tag_status": "pyrotech-owned tag (to create)",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "minecraft:stone_axe:*",
+          "minecraft:iron_axe:*",
+          "minecraft:golden_axe:*",
+          "minecraft:diamond_axe:*",
+          "pyrotech:crude_axe:*",
+          "pyrotech:flint_axe:*",
+          "pyrotech:bone_axe:*",
+          "pyrotech:obsidian_axe:*",
+          "pyrotech:redstone_axe:*",
+          "minecraft:stone_sword:*",
+          "minecraft:iron_sword:*",
+          "minecraft:golden_sword:*",
+          "minecraft:diamond_sword:*",
+          "pyrotech:flint_sword:*",
+          "pyrotech:bone_sword:*",
+          "pyrotech:obsidian_sword:*",
+          "pyrotech:redstone_sword:*",
+          "pyrotech:flint_hunters_knife:*",
+          "pyrotech:bone_hunters_knife:*",
+          "pyrotech:stone_hunters_knife:*",
+          "pyrotech:iron_hunters_knife:*",
+          "pyrotech:gold_hunters_knife:*",
+          "pyrotech:diamond_hunters_knife:*",
+          "pyrotech:obsidian_hunters_knife:*"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:103",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/recipe/MarshmallowStickRecipe.java:42"
+    ],
+    "json_recipe_refs": [
+      "recipes/tech/basic/marshmallow_stick.json"
+    ],
+    "config_refs": [],
+    "n_refs": 3,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-toolShears",
+    "oredict_key": "toolShears",
+    "proposed_modern": "forge:shears",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "minecraft:shears:*",
+          "pyrotech:clay_shears:*",
+          "pyrotech:stone_shears:*",
+          "pyrotech:bone_shears:*",
+          "pyrotech:flint_shears:*",
+          "pyrotech:gold_shears:*",
+          "pyrotech:diamond_shears:*",
+          "pyrotech:obsidian_shears:*"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:200",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/recipe/ShearingPeltLlamaRecipe.java:43",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/recipe/ShearingPeltRecipe.java:43"
+    ],
+    "json_recipe_refs": [
+      "recipes/hunting/shearing_pelt_black.json",
+      "recipes/hunting/shearing_pelt_blue.json",
+      "recipes/hunting/shearing_pelt_blue_light.json",
+      "recipes/hunting/shearing_pelt_brown.json",
+      "recipes/hunting/shearing_pelt_cyan.json",
+      "recipes/hunting/shearing_pelt_gray.json",
+      "recipes/hunting/shearing_pelt_gray_light.json",
+      "recipes/hunting/shearing_pelt_green.json",
+      "recipes/hunting/shearing_pelt_lime.json",
+      "recipes/hunting/shearing_pelt_llama_brown.json",
+      "recipes/hunting/shearing_pelt_llama_creamy.json",
+      "recipes/hunting/shearing_pelt_llama_gray.json",
+      "recipes/hunting/shearing_pelt_llama_white.json",
+      "recipes/hunting/shearing_pelt_magenta.json",
+      "recipes/hunting/shearing_pelt_orange.json",
+      "recipes/hunting/shearing_pelt_pink.json",
+      "recipes/hunting/shearing_pelt_purple.json",
+      "recipes/hunting/shearing_pelt_red.json",
+      "recipes/hunting/shearing_pelt_white.json",
+      "recipes/hunting/shearing_pelt_yellow.json",
+      "recipes/shearing_wheat.json"
+    ],
+    "config_refs": [],
+    "n_refs": 24,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-treeLeaves",
+    "oredict_key": "treeLeaves",
+    "proposed_modern": "minecraft:leaves",
+    "mapping_basis": "explicit",
+    "tag_status": "vanilla 1.20.1 tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/BarrelRecipesAdd.java:24",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/BarrelRecipesAdd.java:25",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/BarrelRecipesAdd.java:26",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/BarrelRecipesAdd.java:27",
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/core/event/HarvestDropsEventHandler.java:53"
+    ],
+    "json_recipe_refs": [],
+    "config_refs": [],
+    "n_refs": 5,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-treeSapling",
+    "oredict_key": "treeSapling",
+    "proposed_modern": "minecraft:saplings",
+    "mapping_basis": "explicit",
+    "tag_status": "vanilla 1.20.1 tag",
+    "registered_by_pyrotech": false,
+    "registrations": [],
+    "lookup_sites": [
+      "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/CrudeDryingRackRecipesAdd.java:34"
+    ],
+    "json_recipe_refs": [
+      "recipes/stick.json"
+    ],
+    "config_refs": [],
+    "n_refs": 2,
+    "status": "not_started"
+  },
+  {
+    "id": "ORE-twine",
+    "oredict_key": "twine",
+    "proposed_modern": "forge:string (+ pyrotech:twine)",
+    "mapping_basis": "explicit",
+    "tag_status": "Forge 47 defined tag",
+    "registered_by_pyrotech": true,
+    "registrations": [
+      {
+        "items": [
+          "minecraft:string",
+          "pyrotech:material:<ItemMaterial.TWINE>",
+          "pyrotech:material:<ItemMaterial.TWINE_DURABLE>"
+        ],
+        "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/core/init/JsonOreDict.java:130",
+        "mechanism": "core.OreDict-Generated.json (user-overridable via core.OreDict-Custom.json)"
+      }
+    ],
+    "lookup_sites": [],
+    "json_recipe_refs": [
+      "recipes/bone_hammer.json",
+      "recipes/bone_spear.json",
+      "recipes/flint_hammer.json",
+      "recipes/flint_spear.json",
+      "recipes/hunting/butchers_knife_bone.json",
+      "recipes/hunting/butchers_knife_diamond.json",
+      "recipes/hunting/butchers_knife_flint.json",
+      "recipes/hunting/butchers_knife_gold.json",
+      "recipes/hunting/butchers_knife_iron.json",
+      "recipes/hunting/butchers_knife_obsidian.json",
+      "recipes/hunting/butchers_knife_stone.json",
+      "recipes/hunting/hunters_knife_bone.json",
+      "recipes/hunting/hunters_knife_diamond.json",
+      "recipes/hunting/hunters_knife_flint.json",
+      "recipes/hunting/hunters_knife_gold.json",
+      "recipes/hunting/hunters_knife_iron.json",
+      "recipes/hunting/hunters_knife_obsidian.json",
+      "recipes/hunting/hunters_knife_stone.json",
+      "recipes/kindling.json",
+      "recipes/stone_hammer.json",
+      "recipes/straw.json",
+      "recipes/tech/basic/compost_bin.json",
+      "recipes/tech/basic/drying_rack.json",
+      "recipes/tech/basic/tanning_rack.json",
+      "recipes/tool/bone_shears.json",
+      "recipes/tool/crude_fishing_rod.json",
+      "recipes/tool/crude_shield.json",
+      "recipes/tool/flint_shears.json"
+    ],
+    "config_refs": [],
+    "n_refs": 29,
+    "status": "not_started"
+  }
+]

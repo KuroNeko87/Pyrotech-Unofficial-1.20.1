@@ -1,0 +1,9 @@
+{
+  "__comment": "JEI client check: removes the shipped crude recipe (and, through the final state, its inherited copy).",
+  "type": "pyrotech:crude_drying",
+  "conditions": [
+    {
+      "type": "forge:false"
+    }
+  ]
+}

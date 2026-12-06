@@ -1,0 +1,11 @@
+{
+  "__comment": "JEI client check: a crude recipe added by data; the drying rack inherits it.",
+  "type": "pyrotech:crude_drying",
+  "ingredient": {
+    "item": "minecraft:kelp"
+  },
+  "result": {
+    "item": "minecraft:dried_kelp"
+  },
+  "time": 200
+}

@@ -1,0 +1,3763 @@
+{
+  "recipe_types": [
+    {
+      "id": "RCP-MECHANICAL_COMPACTING_BIN_RECIPE",
+      "registry": "pyrotech:mechanical_compacting_bin_recipe",
+      "module": "tech.machine",
+      "recipe_class": "MechanicalCompactingBinRecipe",
+      "class_chain": [
+        "MechanicalCompactingBinRecipe",
+        "CompactingBinRecipeBase"
+      ],
+      "properties": [
+        "input:Ingredient",
+        "output:ItemStack",
+        "amount:int",
+        "requiredToolUses:int[]"
+      ],
+      "default_recipe_registrations": 4,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/MechanicalCompactingBinRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "MechanicalCompactingBinRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.MechanicalCompactor",
+          "methods": [
+            "addRecipe",
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/plugin/crafttweaker/ZenMechanicalCompactingBin.java"
+        }
+      ],
+      "jei_files": 2,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/recipe/MechanicalCompactingBinRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/RegistryInitializer.java:19",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-KILN_STONE_RECIPE",
+      "registry": "pyrotech:kiln_stone_recipe",
+      "module": "tech.machine",
+      "recipe_class": "StoneKilnRecipe",
+      "class_chain": [
+        "StoneKilnRecipe",
+        "MachineRecipeBaseKiln",
+        "MachineRecipeItemInItemOutBase",
+        "MachineRecipeItemInBase",
+        "MachineRecipeBase"
+      ],
+      "properties": [
+        "failureChance:float",
+        "failureItems:ItemStack[]",
+        "output:ItemStack",
+        "input:Ingredient",
+        "timeTicks:int"
+      ],
+      "default_recipe_registrations": 6,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/StoneKilnRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "BrickKilnRecipesAdd.registerInheritedRecipes",
+        "StoneKilnRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.StoneKiln",
+          "methods": [
+            "addRecipe",
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/plugin/crafttweaker/ZenStoneKiln.java"
+        },
+        {
+          "zen_class": "mods.pyrotech.PitKiln",
+          "methods": [
+            "addRecipe",
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenKilnPit.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/recipe/StoneKilnRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/RegistryInitializer.java:39",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-MILL_STONE_RECIPE",
+      "registry": "pyrotech:mill_stone_recipe",
+      "module": "tech.machine",
+      "recipe_class": "StoneSawmillRecipe",
+      "class_chain": [
+        "StoneSawmillRecipe",
+        "MachineRecipeBaseSawmill",
+        "MachineRecipeItemInItemOutBase",
+        "MachineRecipeItemInBase",
+        "MachineRecipeBase"
+      ],
+      "properties": [
+        "blade:Ingredient",
+        "woodChips:int",
+        "output:ItemStack",
+        "input:Ingredient",
+        "timeTicks:int"
+      ],
+      "default_recipe_registrations": 4,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/StoneSawmillRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "BrickSawmillRecipesAdd.registerInheritedRecipes",
+        "StoneSawmillRecipesAdd.registerInheritedChoppingBlockRecipes",
+        "StoneSawmillRecipesAdd.registerSawmillRecipeWood"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.StoneSawmill",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/plugin/crafttweaker/ZenStoneSawmill.java"
+        },
+        {
+          "zen_class": "mods.pyrotech.Chopping",
+          "methods": [
+            "addRecipe",
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenChoppingBlock.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/recipe/StoneSawmillRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/RegistryInitializer.java:45",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-CRUCIBLE_STONE_RECIPE",
+      "registry": "pyrotech:crucible_stone_recipe",
+      "module": "tech.machine",
+      "recipe_class": "StoneCrucibleRecipe",
+      "class_chain": [
+        "StoneCrucibleRecipe",
+        "MachineRecipeItemInFluidOutBase",
+        "MachineRecipeItemInBase",
+        "MachineRecipeBase"
+      ],
+      "properties": [
+        "output:FluidStack",
+        "input:Ingredient",
+        "timeTicks:int"
+      ],
+      "default_recipe_registrations": 12,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/StoneCrucibleRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "BrickCrucibleRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.StoneCrucible",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/plugin/crafttweaker/ZenStoneCrucible.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/recipe/StoneCrucibleRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/RegistryInitializer.java:51",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-OVEN_STONE_RECIPE",
+      "registry": "pyrotech:oven_stone_recipe",
+      "module": "tech.machine",
+      "recipe_class": "StoneOvenRecipe",
+      "class_chain": [
+        "StoneOvenRecipe",
+        "MachineRecipeItemInItemOutBase",
+        "MachineRecipeItemInBase",
+        "MachineRecipeBase"
+      ],
+      "properties": [
+        "output:ItemStack",
+        "input:Ingredient",
+        "timeTicks:int"
+      ],
+      "default_recipe_registrations": 1,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/StoneOvenRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "BrickOvenRecipesAdd.registerInheritedRecipes",
+        "StoneOvenRecipesAdd.registerInheritedDryingRackRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.StoneOven",
+          "methods": [
+            "addRecipe",
+            "blacklistSmeltingRecipes",
+            "blacklistAllSmeltingRecipes",
+            "whitelistSmeltingRecipes",
+            "removeRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/plugin/crafttweaker/ZenStoneOven.java"
+        },
+        {
+          "zen_class": "mods.pyrotech.DryingRack",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages",
+            "setBiomeSpeed",
+            "setBiomeSpeed"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenDryingRack.java"
+        },
+        {
+          "zen_class": "mods.pyrotech.CrudeDryingRack",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages",
+            "setBiomeSpeed",
+            "setBiomeSpeed"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenCrudeDryingRack.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/recipe/StoneOvenRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/RegistryInitializer.java:57",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-KILN_BRICK_RECIPE",
+      "registry": "pyrotech:kiln_brick_recipe",
+      "module": "tech.machine",
+      "recipe_class": "BrickKilnRecipe",
+      "class_chain": [
+        "BrickKilnRecipe",
+        "MachineRecipeBaseKiln",
+        "MachineRecipeItemInItemOutBase",
+        "MachineRecipeItemInBase",
+        "MachineRecipeBase"
+      ],
+      "properties": [
+        "failureChance:float",
+        "failureItems:ItemStack[]",
+        "output:ItemStack",
+        "input:Ingredient",
+        "timeTicks:int"
+      ],
+      "default_recipe_registrations": 1,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickKilnRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "BrickKilnRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.BrickKiln",
+          "methods": [
+            "addRecipe",
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/plugin/crafttweaker/ZenBrickKiln.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/recipe/BrickKilnRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/RegistryInitializer.java:93",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-MILL_BRICK_RECIPE",
+      "registry": "pyrotech:mill_brick_recipe",
+      "module": "tech.machine",
+      "recipe_class": "BrickSawmillRecipe",
+      "class_chain": [
+        "BrickSawmillRecipe",
+        "MachineRecipeBaseSawmill",
+        "MachineRecipeItemInItemOutBase",
+        "MachineRecipeItemInBase",
+        "MachineRecipeBase"
+      ],
+      "properties": [
+        "blade:Ingredient",
+        "woodChips:int",
+        "output:ItemStack",
+        "input:Ingredient",
+        "timeTicks:int"
+      ],
+      "default_recipe_registrations": 3,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickSawmillRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "BrickSawmillRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.BrickSawmill",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/plugin/crafttweaker/ZenBrickSawmill.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/recipe/BrickSawmillRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/RegistryInitializer.java:99",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-CRUCIBLE_BRICK_RECIPE",
+      "registry": "pyrotech:crucible_brick_recipe",
+      "module": "tech.machine",
+      "recipe_class": "BrickCrucibleRecipe",
+      "class_chain": [
+        "BrickCrucibleRecipe",
+        "MachineRecipeItemInFluidOutBase",
+        "MachineRecipeItemInBase",
+        "MachineRecipeBase"
+      ],
+      "properties": [
+        "output:FluidStack",
+        "input:Ingredient",
+        "timeTicks:int"
+      ],
+      "default_recipe_registrations": 5,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickCrucibleRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "BrickCrucibleRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.BrickCrucible",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/plugin/crafttweaker/ZenBrickCrucible.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/recipe/BrickCrucibleRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/RegistryInitializer.java:105",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-OVEN_BRICK_RECIPE",
+      "registry": "pyrotech:oven_brick_recipe",
+      "module": "tech.machine",
+      "recipe_class": "BrickOvenRecipe",
+      "class_chain": [
+        "BrickOvenRecipe",
+        "MachineRecipeItemInItemOutBase",
+        "MachineRecipeItemInBase",
+        "MachineRecipeBase"
+      ],
+      "properties": [
+        "output:ItemStack",
+        "input:Ingredient",
+        "timeTicks:int"
+      ],
+      "default_recipe_registrations": 1,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/recipe/BrickOvenRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "BrickOvenRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.BrickOven",
+          "methods": [
+            "addRecipe",
+            "blacklistSmeltingRecipes",
+            "blacklistAllSmeltingRecipes",
+            "whitelistSmeltingRecipes",
+            "removeRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/plugin/crafttweaker/ZenBrickOven.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/recipe/BrickOvenRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/init/RegistryInitializer.java:111",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-PIT_RECIPE",
+      "registry": "pyrotech:pit_recipe",
+      "module": "tech.refractory",
+      "recipe_class": "PitBurnRecipe",
+      "class_chain": [
+        "PitBurnRecipe"
+      ],
+      "properties": [
+        "inputMatcher:BlockMetaMatcher",
+        "output:ItemStack",
+        "burnStages:int",
+        "totalBurnTimeTicks:int",
+        "fluidProduced:FluidStack",
+        "failureChance:float",
+        "failureItems:ItemStack[]",
+        "requiresRefractoryBlocks:boolean",
+        "fluidLevelAffectsFailureChance:boolean"
+      ],
+      "default_recipe_registrations": 4,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/refractory/init/recipe/BurnPitRecipesAdd.java"
+      ],
+      "inheritance_hooks": [],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.Burn",
+          "methods": [
+            "removeRecipes",
+            "removeAllRecipes",
+            "createBuilder",
+            "setBurnStages",
+            "setTotalBurnTimeTicks",
+            "setFluidProduced",
+            "setFailureChance",
+            "addFailureItem",
+            "setRequiresRefractoryBlocks",
+            "setFluidLevelAffectsFailureChance",
+            "register"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/refractory/plugin/crafttweaker/ZenBurn.java"
+        }
+      ],
+      "jei_files": 3,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/refractory/recipe/PitBurnRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/refractory/init/RegistryInitializer.java:39",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-BLOOMERY_RECIPE",
+      "registry": "pyrotech:bloomery_recipe",
+      "module": "tech.bloomery",
+      "recipe_class": "BloomeryRecipe",
+      "class_chain": [
+        "BloomeryRecipe",
+        "BloomeryRecipeBase"
+      ],
+      "properties": [
+        "input:Ingredient",
+        "output:ItemStack",
+        "outputBloom:ItemStack",
+        "burnTimeTicks:int",
+        "experience:float",
+        "failureChance:float",
+        "bloomYieldMin:int",
+        "bloomYieldMax:int",
+        "slagCount:int",
+        "failureItems:FailureItem[]",
+        "slagItem:ItemStack",
+        "anvilTiers:AnvilRecipe.EnumTier[]",
+        "langKey:String",
+        "itemStack:ItemStack",
+        "weight:int"
+      ],
+      "default_recipe_registrations": 2,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/bloomery/init/recipe/BloomeryRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "BloomeryRecipesAdd.applyCompatRecipes",
+        "BloomeryRecipesAdd.registerBloomAnvilRecipe",
+        "BloomeryRecipesAdd.registerBloomAnvilRecipes",
+        "WitherForgeRecipesAdd.registerBloomAnvilRecipes",
+        "WitherForgeRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.Bloomery",
+          "methods": [
+            "removeAllBloomeryRecipes",
+            "removeAllWitherForgeRecipes",
+            "removeBloomeryRecipes",
+            "removeWitherForgeRecipes",
+            "createBloomeryBuilder",
+            "createWitherForgeBuilder",
+            "addBloomeryFuelModifier",
+            "addWitherForgeFuelModifier",
+            "setBloomGameStages",
+            "setBloomeryGameStages",
+            "setWitherForgeGameStages",
+            "setBurnTimeTicks",
+            "setExperience",
+            "setFailureChance",
+            "setBloomYield",
+            "setSlagItem",
+            "addFailureItem",
+            "setLangKey",
+            "setAnvilTiers",
+            "register"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/bloomery/plugin/crafttweaker/ZenBloomery.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/bloomery/recipe/BloomeryRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/bloomery/ModuleTechBloomery.java:100",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-WITHER_FORGE_RECIPE",
+      "registry": "pyrotech:wither_forge_recipe",
+      "module": "tech.bloomery",
+      "recipe_class": "WitherForgeRecipe",
+      "class_chain": [
+        "WitherForgeRecipe",
+        "BloomeryRecipeBase"
+      ],
+      "properties": [
+        "input:Ingredient",
+        "output:ItemStack",
+        "outputBloom:ItemStack",
+        "burnTimeTicks:int",
+        "experience:float",
+        "failureChance:float",
+        "bloomYieldMin:int",
+        "bloomYieldMax:int",
+        "slagCount:int",
+        "failureItems:FailureItem[]",
+        "slagItem:ItemStack",
+        "anvilTiers:AnvilRecipe.EnumTier[]",
+        "langKey:String",
+        "itemStack:ItemStack",
+        "weight:int"
+      ],
+      "default_recipe_registrations": 2,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/bloomery/init/recipe/WitherForgeRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "WitherForgeRecipesAdd.registerBloomAnvilRecipes",
+        "WitherForgeRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.Bloomery",
+          "methods": [
+            "removeAllBloomeryRecipes",
+            "removeAllWitherForgeRecipes",
+            "removeBloomeryRecipes",
+            "removeWitherForgeRecipes",
+            "createBloomeryBuilder",
+            "createWitherForgeBuilder",
+            "addBloomeryFuelModifier",
+            "addWitherForgeFuelModifier",
+            "setBloomGameStages",
+            "setBloomeryGameStages",
+            "setWitherForgeGameStages",
+            "setBurnTimeTicks",
+            "setExperience",
+            "setFailureChance",
+            "setBloomYield",
+            "setSlagItem",
+            "addFailureItem",
+            "setLangKey",
+            "setAnvilTiers",
+            "register"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/bloomery/plugin/crafttweaker/ZenBloomery.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/bloomery/recipe/WitherForgeRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/bloomery/ModuleTechBloomery.java:106",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-KILN_PIT_RECIPE",
+      "registry": "pyrotech:kiln_pit_recipe",
+      "module": "tech.basic",
+      "recipe_class": "KilnPitRecipe",
+      "class_chain": [
+        "KilnPitRecipe"
+      ],
+      "properties": [
+        "input:Ingredient",
+        "output:ItemStack",
+        "burnTimeTicks:int",
+        "failureChance:float",
+        "failureItems:ItemStack[]"
+      ],
+      "default_recipe_registrations": 14,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/PitKilnRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "StoneKilnRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.PitKiln",
+          "methods": [
+            "addRecipe",
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenKilnPit.java"
+        }
+      ],
+      "jei_files": 2,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/KilnPitRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:15",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-CRUDE_DRYING_RACK_RECIPE",
+      "registry": "pyrotech:crude_drying_rack_recipe",
+      "module": "tech.basic",
+      "recipe_class": "CrudeDryingRackRecipe",
+      "class_chain": [
+        "CrudeDryingRackRecipe",
+        "DryingRackRecipeBase"
+      ],
+      "properties": [
+        "input:Ingredient",
+        "output:ItemStack",
+        "dryTimeTicks:int"
+      ],
+      "default_recipe_registrations": 5,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/CrudeDryingRackRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "DryingRackRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.CrudeDryingRack",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages",
+            "setBiomeSpeed",
+            "setBiomeSpeed"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenCrudeDryingRack.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/CrudeDryingRackRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:21",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-DRYING_RACK_RECIPE",
+      "registry": "pyrotech:drying_rack_recipe",
+      "module": "tech.basic",
+      "recipe_class": "DryingRackRecipe",
+      "class_chain": [
+        "DryingRackRecipe",
+        "DryingRackRecipeBase"
+      ],
+      "properties": [
+        "input:Ingredient",
+        "output:ItemStack",
+        "dryTimeTicks:int"
+      ],
+      "default_recipe_registrations": 1,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/DryingRackRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "DryingRackRecipesAdd.registerInheritedRecipes",
+        "StoneOvenRecipesAdd.registerInheritedDryingRackRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.DryingRack",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages",
+            "setBiomeSpeed",
+            "setBiomeSpeed"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenDryingRack.java"
+        },
+        {
+          "zen_class": "mods.pyrotech.CrudeDryingRack",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages",
+            "setBiomeSpeed",
+            "setBiomeSpeed"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenCrudeDryingRack.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/DryingRackRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:27",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-CHOPPING_BLOCK_RECIPE",
+      "registry": "pyrotech:chopping_block_recipe",
+      "module": "tech.basic",
+      "recipe_class": "ChoppingBlockRecipe",
+      "class_chain": [
+        "ChoppingBlockRecipe"
+      ],
+      "properties": [
+        "input:Ingredient",
+        "output:ItemStack",
+        "chops:int[]",
+        "quantities:int[]"
+      ],
+      "default_recipe_registrations": 1,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/ChoppingBlockRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "ChoppingBlockRecipesAdd.applyCompatRecipes",
+        "StoneSawmillRecipesAdd.registerInheritedChoppingBlockRecipes",
+        "StoneSawmillRecipesAdd.registerSawmillRecipeWood"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.Chopping",
+          "methods": [
+            "addRecipe",
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenChoppingBlock.java"
+        }
+      ],
+      "jei_files": 2,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/ChoppingBlockRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:33",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-GRANITE_ANVIL_RECIPE",
+      "registry": "pyrotech:granite_anvil_recipe",
+      "module": "tech.basic",
+      "recipe_class": "AnvilRecipe",
+      "class_chain": [
+        "AnvilRecipe"
+      ],
+      "properties": [
+        "input:Ingredient",
+        "output:ItemStack",
+        "hits:int",
+        "type:EnumType",
+        "tiers:EnumTier[]"
+      ],
+      "default_recipe_registrations": 52,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/AnvilGraniteRecipesAdd.java",
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/AnvilObsidianRecipesAdd.java",
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/AnvilIroncladRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "AnvilIroncladRecipesAdd.registerInheritedRecipes",
+        "AnvilObsidianRecipesAdd.registerInheritedRecipes",
+        "BloomeryRecipesAdd.applyCompatRecipes",
+        "BloomeryRecipesAdd.registerBloomAnvilRecipe",
+        "BloomeryRecipesAdd.registerBloomAnvilRecipes",
+        "WitherForgeRecipesAdd.registerBloomAnvilRecipes",
+        "WitherForgeRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.Bloomery",
+          "methods": [
+            "removeAllBloomeryRecipes",
+            "removeAllWitherForgeRecipes",
+            "removeBloomeryRecipes",
+            "removeWitherForgeRecipes",
+            "createBloomeryBuilder",
+            "createWitherForgeBuilder",
+            "addBloomeryFuelModifier",
+            "addWitherForgeFuelModifier",
+            "setBloomGameStages",
+            "setBloomeryGameStages",
+            "setWitherForgeGameStages",
+            "setBurnTimeTicks",
+            "setExperience",
+            "setFailureChance",
+            "setBloomYield",
+            "setSlagItem",
+            "addFailureItem",
+            "setLangKey",
+            "setAnvilTiers",
+            "register"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/bloomery/plugin/crafttweaker/ZenBloomery.java"
+        },
+        {
+          "zen_class": "mods.pyrotech.IroncladAnvil",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenAnvilIronclad.java"
+        },
+        {
+          "zen_class": "mods.pyrotech.ObsidianAnvil",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenAnvilObsidian.java"
+        },
+        {
+          "zen_class": "mods.pyrotech.GraniteAnvil",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenAnvilGranite.java"
+        }
+      ],
+      "jei_files": 2,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/AnvilRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:39",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-COMPACTING_BIN_RECIPE",
+      "registry": "pyrotech:compacting_bin_recipe",
+      "module": "tech.basic",
+      "recipe_class": "CompactingBinRecipe",
+      "class_chain": [
+        "CompactingBinRecipe",
+        "CompactingBinRecipeBase"
+      ],
+      "properties": [
+        "input:Ingredient",
+        "output:ItemStack",
+        "amount:int",
+        "requiredToolUses:int[]"
+      ],
+      "default_recipe_registrations": 16,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/CompactingBinRecipesAdd.java"
+      ],
+      "inheritance_hooks": [
+        "MechanicalCompactingBinRecipesAdd.registerInheritedRecipes"
+      ],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.CompactingBin",
+          "methods": [
+            "addRecipe",
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenCompactingBin.java"
+        }
+      ],
+      "jei_files": 2,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/CompactingBinRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:45",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-CAMPFIRE_RECIPE",
+      "registry": "pyrotech:campfire_recipe",
+      "module": "tech.basic",
+      "recipe_class": "CampfireRecipe",
+      "class_chain": [
+        "CampfireRecipe"
+      ],
+      "properties": [
+        "input:Ingredient",
+        "output:ItemStack",
+        "ticks:int"
+      ],
+      "default_recipe_registrations": 1,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/CampfireRecipesAdd.java"
+      ],
+      "inheritance_hooks": [],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.BrickOven",
+          "methods": [
+            "addRecipe",
+            "blacklistSmeltingRecipes",
+            "blacklistAllSmeltingRecipes",
+            "whitelistSmeltingRecipes",
+            "removeRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/machine/plugin/crafttweaker/ZenBrickOven.java"
+        },
+        {
+          "zen_class": "mods.pyrotech.Campfire",
+          "methods": [
+            "addRecipe",
+            "blacklistSmeltingRecipes",
+            "blacklistAllSmeltingRecipes",
+            "whitelistSmeltingRecipes",
+            "removeRecipes",
+            "whitelistFuel",
+            "blacklistFuel",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenCampfire.java"
+        }
+      ],
+      "jei_files": 2,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/CampfireRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:51",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-WORKTABLE_RECIPE",
+      "registry": "pyrotech:worktable_recipe",
+      "module": "tech.basic",
+      "recipe_class": "WorktableRecipe",
+      "class_chain": [
+        "WorktableRecipe"
+      ],
+      "properties": [
+        "recipe:IRecipe",
+        "toolList:List<Item>",
+        "toolDamage:int",
+        "stages:Stages"
+      ],
+      "default_recipe_registrations": 0,
+      "defaults_source": [],
+      "inheritance_hooks": [],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.Worktable",
+          "methods": [
+            "buildShaped",
+            "buildShapeless",
+            "setName",
+            "setTool",
+            "setMirrored",
+            "setHidden",
+            "setRecipeFunction",
+            "setRecipeAction",
+            "setRecipeGameStages",
+            "register",
+            "addShaped",
+            "addShaped",
+            "addShapeless",
+            "addShapeless",
+            "blacklistVanillaRecipes",
+            "blacklistAllVanillaRecipes",
+            "whitelistVanillaRecipes",
+            "removeRecipes",
+            "setGameStages",
+            "setStoneGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenWorktable.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/WorktableRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:57",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-SOAKING_POT_RECIPE",
+      "registry": "pyrotech:soaking_pot_recipe",
+      "module": "tech.basic",
+      "recipe_class": "SoakingPotRecipe",
+      "class_chain": [
+        "SoakingPotRecipe"
+      ],
+      "properties": [
+        "output:ItemStack",
+        "inputItem:Ingredient",
+        "inputFluid:FluidStack",
+        "campfireRequired:boolean",
+        "timeTicks:int"
+      ],
+      "default_recipe_registrations": 29,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/SoakingPotRecipesAdd.java"
+      ],
+      "inheritance_hooks": [],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.SoakingPot",
+          "methods": [
+            "addRecipe",
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenSoakingPot.java"
+        }
+      ],
+      "jei_files": 2,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/SoakingPotRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:63",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-COMPOST_BIN_RECIPE",
+      "registry": "pyrotech:compost_bin_recipe",
+      "module": "tech.basic",
+      "recipe_class": "CompostBinRecipe",
+      "class_chain": [
+        "CompostBinRecipe",
+        "CompostBinRecipeBase"
+      ],
+      "properties": [
+        "input:ItemStack",
+        "output:ItemStack",
+        "compostValue:int"
+      ],
+      "default_recipe_registrations": 2,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/CompostBinRecipesAdd.java"
+      ],
+      "inheritance_hooks": [],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.CompostBin",
+          "methods": [
+            "removeRecipeByInput",
+            "removeRecipesByOutput",
+            "addRecipe",
+            "addRecipe",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenCompostBin.java"
+        }
+      ],
+      "jei_files": 1,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/CompostBinRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:69",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-BARREL_RECIPE",
+      "registry": "pyrotech:barrel_recipe",
+      "module": "tech.basic",
+      "recipe_class": "BarrelRecipe",
+      "class_chain": [
+        "BarrelRecipe"
+      ],
+      "properties": [
+        "output:FluidStack",
+        "inputItems:Ingredient[]",
+        "inputFluid:FluidStack",
+        "timeTicks:int"
+      ],
+      "default_recipe_registrations": 4,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/BarrelRecipesAdd.java"
+      ],
+      "inheritance_hooks": [],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.Barrel",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenBarrel.java"
+        }
+      ],
+      "jei_files": 2,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/BarrelRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:75",
+      "status": "not_started"
+    },
+    {
+      "id": "RCP-TANNING_RACK_RECIPE",
+      "registry": "pyrotech:tanning_rack_recipe",
+      "module": "tech.basic",
+      "recipe_class": "TanningRackRecipe",
+      "class_chain": [
+        "TanningRackRecipe"
+      ],
+      "properties": [
+        "output:ItemStack",
+        "inputItem:Ingredient",
+        "rainFailureItem:ItemStack",
+        "timeTicks:int"
+      ],
+      "default_recipe_registrations": 2,
+      "defaults_source": [
+        "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/recipe/TanningRackRecipesAdd.java"
+      ],
+      "inheritance_hooks": [],
+      "crafttweaker": [
+        {
+          "zen_class": "mods.pyrotech.TanningRack",
+          "methods": [
+            "addRecipe",
+            "removeRecipes",
+            "removeAllRecipes",
+            "setGameStages"
+          ],
+          "file": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/plugin/crafttweaker/ZenTanningRack.java"
+        }
+      ],
+      "jei_files": 2,
+      "source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/recipe/TanningRackRecipe.java",
+      "registry_source": "src/main/java/com/codetaylor/mc/pyrotech/modules/tech/basic/init/RegistryInitializer.java:81",
+      "status": "not_started"
+    }
+  ],
+  "crafting_json": [
+    {
+      "file": "crude_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "pyroberry_wine.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "leather_chestplate.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "iron_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "flint_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "bone_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_leggings_fireproof.json",
+      "type": "pyrotech:leather_fire_protection",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "bread_dough.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "pyroberry_cocktail.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "diamond_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "shearing_wheat.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "arrow.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "_factories.json",
+      "type": null,
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "gloamberry_wine.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "masonry_brick_stairs.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "item_frame.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "stone_door.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "stone_shovel.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "clay_ball.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "bow_drill_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "stone_sword.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "torch_vanilla_coal.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "plant_fibers.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "cake.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "cobblestone_slab.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "lead.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "gold_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "shears.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "stick.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "refractory_door.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_strap_from_leather_small.json",
+      "type": "pyrotech:hunters_knife_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "refractory_clay_ball_from_refractory_clay_lump.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_leggings.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "log_pile.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_durable_sheet.json",
+      "type": "pyrotech:hunters_knife_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "fire_charge.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "furnace_core.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "bone_spear.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "gloamberry_seeds.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "cob_2x2a.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "stone_tool_shaft.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "boat_birch.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "cob_2x2b.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "refractory_clay_lump.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "obsidian_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "cookie_dough.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_boots.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "kindling.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "masonry_brick_block.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "boat_oak.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "refractory_brick_unfired.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "bone_hammer_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_helmet.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "twine.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "refractory_brick_stairs.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "leather_durable_strap.json",
+      "type": "pyrotech:hunters_knife_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "stone_hoe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_helmet_fireproof.json",
+      "type": "pyrotech:leather_fire_protection",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "dried_plant_fibers.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "bow.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "refractory_brick_wall.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "unfired_brick.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_durable_cord.json",
+      "type": "pyrotech:hunters_knife_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "refractory_clay_lump_from_unfired_refractory_brick.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "bow_drill_durable_stick.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "clay.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "cobbled_granite.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_cord.json",
+      "type": "pyrotech:hunters_knife_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "bow_drill_durable_repair.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "boat_dark_oak.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "stone_axe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "magma_cream.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "plant_fibers_from_tallgrass.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "boat_acacia.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "mud.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "cob_3x3.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "cobbled_limestone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "flint_hammer_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "stone_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "flint_spear.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "furnace.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "clay_lump.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "cobbled_diorite.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "straw.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "book.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "straw_bed.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_sheet.json",
+      "type": "pyrotech:hunters_knife_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "pyroberry_seeds.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "freckleberry_wine.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "cobblestone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_boots_fireproof.json",
+      "type": "pyrotech:leather_fire_protection",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "freckleberry_seeds.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "refractory_glass.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "refractory_brick_block.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "crude_spear.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "stone_pickaxe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "thatch.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_strap.json",
+      "type": "pyrotech:hunters_knife_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "straw_from_thatch.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "refractory_clay_ball.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "masonry_brick_wall.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "cobbled_andesite.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "crafting_table.json",
+      "type": "pyrotech:crafting_table",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "saddle.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "boat_spruce.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "crafting_table_template.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "leather_chestplate_fireproof.json",
+      "type": "pyrotech:leather_fire_protection",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "chest.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "dough.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "boat_jungle.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/stone_crucible.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/cog_bone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/sawmill_blade_iron.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/cog_flint.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/stone_oven.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/sawmill_blade_bone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/brick_oven.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/cog_iron.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/mechanical_compacting_bin_fallback.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/brick_kiln.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/mechanical_mulch_spreader.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/cog_wood.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/stone_kiln.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/cog_stone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/trip_hammer.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/cog_gold.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/mechanical_bellows.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/bellows.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/brick_sawmill.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/cog_obsidian.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/cog_diamond.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/stone_crucible_fallback.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/brick_crucible.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/sawmill_blade_flint.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/sawmill_blade_diamond.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/mechanical_hopper.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/sawmill_blade_obsidian.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/stone_sawmill.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/sawmill_blade_gold.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/mechanical_compacting_bin.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/machine/sawmill_blade_stone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/refractory/tar_collector_brick.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/refractory/tar_drain_brick.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/refractory/tar_collector_stone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/refractory/tar_drain_stone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/bloomery/tongs_obsidian.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/bloomery/bloomery.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/bloomery/tongs_diamond.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/bloomery/tongs_iron.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/bloomery/wither_forge.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/bloomery/tongs_stone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/bloomery/tongs_flint.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/bloomery/tongs_bone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/bloomery/tongs_gold.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/compost_bin.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/worktable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/kiln_pit.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/drying_rack_crude.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/chopping_block.json",
+      "type": "pyrotech:chopping_block",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/soaking_pot.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/compacting_bin.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/marshmallow.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/tinder.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/anvil_obsidian.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/anvil_granite.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/marshmallow_stick.json",
+      "type": "pyrotech:marshmallow_stick",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": false
+    },
+    {
+      "file": "tech/basic/worktable_stone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/tanning_rack.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": false
+    },
+    {
+      "file": "tech/basic/dried_plant_fibers_from_pit_kiln.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/barrel.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/barrel_lid.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/anvil_iron_plated.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tech/basic/drying_rack.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "bucket/bucket_wood.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "bucket/bucket_stone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "bucket/bucket_clay_unfired.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "bucket/bucket_refractory_unfired.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/stash.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/shelf_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/wood_rack.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/stone_tank_empty.json",
+      "type": "pyrotech:tank_flush",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/stone_tank.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/crate.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/stone_faucet.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/brick_tank.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/brick_tank_empty.json",
+      "type": "pyrotech:tank_flush",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/bag_simple.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/shelf.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/bag_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/brick_faucet.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/crate_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "storage/stash_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/crude_axe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_pickaxe_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_shears.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_axe_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_shovel.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_axe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_shovel_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_shovel_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/crude_fishing_rod.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/quartz_shovel.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_hoe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_pickaxe_durable_repair.json",
+      "type": "pyrotech:bone_tool_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/quartz_pickaxe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_axe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_sword.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_hoe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/diamond_shears.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_tool_repair_kit.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/obsidian_hoe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/obsidian_shears.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/crude_shield.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/crude_shovel.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_hoe_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/quartz_hoe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_shovel_durable_repair.json",
+      "type": "pyrotech:flint_tool_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/obsidian_sword.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/redstone_sword.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_pickaxe_durable_repair.json",
+      "type": "pyrotech:flint_tool_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/crude_pickaxe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_axe_durable_repair.json",
+      "type": "pyrotech:bone_tool_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_hoe_durable_repair.json",
+      "type": "pyrotech:bone_tool_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_axe_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_pickaxe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_pickaxe_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/redstone_hoe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/durable_shield.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/unfired_clay_shears.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_axe_durable_repair.json",
+      "type": "pyrotech:flint_tool_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/obsidian_pickaxe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/redstone_axe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/quartz_sword.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/stone_shears.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_pickaxe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/obsidian_axe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_shears.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/redstone_pickaxe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_sword.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_hoe_durable_repair.json",
+      "type": "pyrotech:flint_tool_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_shovel_durable_repair.json",
+      "type": "pyrotech:bone_tool_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/obsidian_shovel.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/flint_shovel.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/quartz_axe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_hoe_durable.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/crude_hoe.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/redstone_shovel.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/gold_shears.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "tool/bone_tool_repair_kit.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/leather_chestplate_durable.json",
+      "type": "pyrotech:leather_durable_upgrade",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/scraping_pelt_small.json",
+      "type": "pyrotech:scraping_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": false
+    },
+    {
+      "file": "hunting/leather_repair_leggings.json",
+      "type": "pyrotech:leather_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/leather_repair_boots.json",
+      "type": "pyrotech:leather_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/leather_repair_kit.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/scraping_pelt.json",
+      "type": "pyrotech:scraping_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": false
+    },
+    {
+      "file": "hunting/butchers_knife_diamond.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_llama_white.json",
+      "type": "pyrotech:shearing_pelt_llama",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/butchers_knife_bone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_purple.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/hunters_knife_gold.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_pink.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/arrow_bone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_magenta.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/leather_leggings_durable.json",
+      "type": "pyrotech:leather_durable_upgrade",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/leather_repair_helmet.json",
+      "type": "pyrotech:leather_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_brown.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/leather_helmet_durable.json",
+      "type": "pyrotech:leather_durable_upgrade",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_orange.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/butchers_knife_iron.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_red.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_yellow.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/leather_durable_upgrade_kit.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_gray.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_blue.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/arrow_flint.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/scraping_pelt_small_shard.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": false
+    },
+    {
+      "file": "hunting/leather_durable_repair_kit.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_cyan.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/hunters_knife_diamond.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_llama_brown.json",
+      "type": "pyrotech:shearing_pelt_llama",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/hunters_knife_iron.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/hunters_knife_flint.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/hunters_knife_bone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/leather_boots_durable.json",
+      "type": "pyrotech:leather_durable_upgrade",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/hunters_knife_stone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/fletching.json",
+      "type": "pyrotech:hunters_knife_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/butchers_block.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/butchers_knife_flint.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/leather_repair_chestplate.json",
+      "type": "pyrotech:leather_repair",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_lime.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_white.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_black.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_green.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/butchers_knife_stone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/washing_hide_small.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "hunting/shearing_pelt_llama_gray.json",
+      "type": "pyrotech:shearing_pelt_llama",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/shearing_pelt_gray_light.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/scraping_pelt_shard.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": false
+    },
+    {
+      "file": "hunting/shearing_pelt_llama_creamy.json",
+      "type": "pyrotech:shearing_pelt_llama",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/butchers_knife_gold.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/hunters_knife_obsidian.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/washing_hide.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": false
+    },
+    {
+      "file": "hunting/shearing_pelt_blue_light.json",
+      "type": "pyrotech:shearing_pelt",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "hunting/butchers_knife_obsidian.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "ignition/matchstick.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "ignition/igniter_brick.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "ignition/igniter_stone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": false,
+      "uses_meta": true
+    },
+    {
+      "file": "ignition/torch_stone.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "ignition/torch_fiber.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "ignition/flint_and_tinder.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "ignition/lamp_oil.json",
+      "type": "minecraft:crafting_shaped",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    },
+    {
+      "file": "ignition/bow_drill.json",
+      "type": "minecraft:crafting_shapeless",
+      "conditions": [
+        "modules_enabled"
+      ],
+      "uses_oredict": true,
+      "uses_meta": true
+    }
+  ]
+}

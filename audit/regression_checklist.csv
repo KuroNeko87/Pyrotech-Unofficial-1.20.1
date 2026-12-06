@@ -1,0 +1,186 @@
+id,version,fix,issues,regression_test,status
+REG-FIX-001,1.6.19,Tanks should not disappear when using them in a crafting grid [(#447)](https://github.com/codetaylor/pyrotech-1.12/issues/447),"[""447""]",,not_started
+REG-FIX-002,1.6.19,Buckets should break upon reaching zero durability in a crafting grid,[],,not_started
+REG-FIX-003,1.6.16,Items dropped from player inventory should not be captured by Carcasses on player death [(#443)](https://github.com/codetaylor/pyrotech-1.12/issues/443),"[""443""]",,not_started
+REG-FIX-004,1.6.13,"Crude Shovel, Axe, Hoe, and Shovel should respect configured durability [(#433)](https://github.com/codetaylor/pyrotech-1.12/issues/433)","[""433""]",,not_started
+REG-FIX-005,1.6.12,Worktable should support JEI post `jei_1.12.2:4.16.1.302` [(#431)](https://github.com/codetaylor/pyrotech-1.12/issues/431),"[""431""]",,not_started
+REG-FIX-006,1.6.12,Freckleberry crops should only return more than one seed if broken when fully grown [(#429)](https://github.com/codetaylor/pyrotech-1.12/issues/429),"[""429""]",,not_started
+REG-FIX-007,1.6.12,Obsidian Anvil should correctly inherit Granite and Ironclad Anvil recipes [(#414)](https://github.com/codetaylor/pyrotech-1.12/issues/414),"[""414""]",,not_started
+REG-FIX-008,1.6.11,Compost Bin recipes added with CraftTweaker should work [(#427)](https://github.com/codetaylor/pyrotech-1.12/issues/427),"[""427""]",,not_started
+REG-FIX-009,1.6.10,Stone Drain and Refractory Drain should drain over their entire specified ranges [(#426)](https://github.com/codetaylor/pyrotech-1.12/issues/426),"[""426""]",,not_started
+REG-FIX-010,1.6.9,Multiblock tank fluid should settle all the way to the bottom,[],,not_started
+REG-FIX-011,1.6.9,Tank fluid capability `getTankProperties()` should return correct `IFluidTankProperties`,[],,not_started
+REG-FIX-012,1.6.7,Wooden bucket should break in slot 0,[],,not_started
+REG-FIX-013,1.6.6,Wooden bucket should break in offhand [(#407)](https://github.com/codetaylor/pyrotech-1.12/issues/407),"[""407""]",,not_started
+REG-FIX-014,1.6.6,Obsidian Anvil CrT integration unregistered [(#408)](https://github.com/codetaylor/pyrotech-1.12/issues/408),"[""408""]",,not_started
+REG-FIX-015,1.6.5,Infinite matchsticks [(#402)](https://github.com/codetaylor/pyrotech-1.12/issues/402),"[""402""]",,not_started
+REG-FIX-016,1.6.1,Z-fighting with fully filled oil lamp [(#393)](https://github.com/codetaylor/pyrotech-1.12/issues/393),"[""393""]",,not_started
+REG-FIX-017,1.6.1,Oil lamp missing bottom fluid texture,[],,not_started
+REG-FIX-018,1.6.0,Hammering anvil bloom shouldn't show progress particles with zero hammer power,[],,not_started
+REG-FIX-019,1.6.0,Pit Burn doesn't work correctly with SpongeForge [(#213)](https://github.com/codetaylor/pyrotech-1.12/issues/213),"[""213""]",,not_started
+REG-FIX-020,1.6.0,Pit Kiln doesn't properly extinguish in rain,[],,not_started
+REG-FIX-021,1.6.0,Ironclad Anvil used Granite Anvil config value for `BLOOM_EXTRA_DAMAGE_CHANCE`,[],,not_started
+REG-FIX-022,1.6.0,Cogs continue to render movement when the game is paused,[],,not_started
+REG-FIX-023,1.6.0,*EXPERIMENTAL*: Vanilla Hoppers not filling stashes past increments of 64 [(#380)](https://github.com/codetaylor/pyrotech-1.12/issues/380),"[""380""]",,not_started
+REG-FIX-024,1.6.0,*EXPERIMENTAL*: Vanilla Hoppers not filling crates past increments of 64,[],,not_started
+REG-FIX-025,1.6.0,*EXPERIMENTAL*: Vanilla Hoppers not filling shelves past increments of 64,[],,not_started
+REG-FIX-026,1.5.25,Sawmill should only play the final work complete sound once,[],,not_started
+REG-FIX-027,1.5.23,Soaking pot voids items in recipes resulting in stacks over the max stack size [(#381)](https://github.com/codetaylor/pyrotech-1.12/issues/381),"[""381""]",,not_started
+REG-FIX-028,1.5.22,ToP displays sawmill recipes result amounts incorrectly [(#376)](https://github.com/codetaylor/pyrotech-1.12/issues/376),"[""376""]",,not_started
+REG-FIX-029,1.5.21,Pyrotech buckets delete objects when placing water [(#375)](https://github.com/codetaylor/pyrotech-1.12/issues/375),"[""375""]",,not_started
+REG-FIX-030,1.5.20,Empty bucket Crucible recipe output displayed in Waila,[],,not_started
+REG-FIX-031,1.5.19,Milk buckets shouldn't stack and void on use [(#374)](https://github.com/codetaylor/pyrotech-1.12/issues/374),"[""374""]",,not_started
+REG-FIX-032,1.5.18,Irregular behavior when transferring items from the rock bag into containers,[],,not_started
+REG-FIX-033,1.5.17,Rendering issue when Crude Drying Rack placed above Drying Rack,[],,not_started
+REG-FIX-034,1.5.16,Slag should scale with respect to the amount of ore in the bloomery and not the bloomery capacity [(#369)](https://github.com/codetaylor/pyrotech-1.12/issues/369),"[""369""]",,not_started
+REG-FIX-035,1.5.15,Rock Bag ToP error [(#366)](https://github.com/codetaylor/pyrotech-1.12/issues/366),"[""366""]",,not_started
+REG-FIX-036,1.5.14,Compost Bin ToP error [(#364)](https://github.com/codetaylor/pyrotech-1.12/issues/364),"[""364""]",,not_started
+REG-FIX-037,1.5.12,Infinite fuel exploit [(#356)](https://github.com/codetaylor/pyrotech-1.12/issues/356),"[""356""]",,not_started
+REG-FIX-038,1.5.10,Dense redstone crystals don't play sounds on a dedicated server and spam error in client log [(#350)](https://github.com/codetaylor/pyrotech-1.12/issues/350),"[""350""]",,not_started
+REG-FIX-039,1.5.8,Broken bloom block item stack display name,[],,not_started
+REG-FIX-040,1.5.7,"Rock Bag voids contents when placed and replaces a block, ie. tall grass, rocks [(#341)](https://github.com/codetaylor/pyrotech-1.12/issues/341)","[""341""]",,not_started
+REG-FIX-041,1.5.5,Soaking Pot should require campfire when specified in ZS,[],,not_started
+REG-FIX-042,1.5.5,Hwyla / ToP should not indicate Soaking Pot needs a campfire if it has one lit below,[],,not_started
+REG-FIX-043,1.5.4,Torches don't attach to walls [(#334)](https://github.com/codetaylor/pyrotech-1.12/issues/334),"[""334""]",,not_started
+REG-FIX-044,1.5.3,Torches don't ignite on client connected to server [(#333)](https://github.com/codetaylor/pyrotech-1.12/issues/333),"[""333""]",,not_started
+REG-FIX-045,1.5.2,Red Sandstone Rock can't be placed in rock bags [(#332)](https://github.com/codetaylor/pyrotech-1.12/issues/332),"[""332""]",,not_started
+REG-FIX-046,1.5.2,Netherrack Gib can't be placed in rock bags,[],,not_started
+REG-FIX-047,1.5.1,Refractory Tank empty recipe is messed up [(#331)](https://github.com/codetaylor/pyrotech-1.12/issues/331),"[""331""]",,not_started
+REG-FIX-048,1.5.0,ToP/Waila displays incorrect fuel time for brick machines,[],,not_started
+REG-FIX-049,1.5.0,Lang keys in ore compat and custom slag file will now work properly with keys not suffixed with `.name` [(#330)](https://github.com/codetaylor/pyrotech-1.12/issues/330),"[""330""]",,not_started
+REG-FIX-050,1.4.34,Obsidian hammer is assigned the incorrect material [(#321)](https://github.com/codetaylor/pyrotech-1.12/issues/321),"[""321""]",,not_started
+REG-FIX-051,1.4.33,Server crash,[],,not_started
+REG-FIX-052,1.4.32,Custom cogs aren't properly recognized,[],,not_started
+REG-FIX-053,1.4.32,Custom cogs don't have a cog tooltip,[],,not_started
+REG-FIX-054,1.4.32,Config comment for cogs should not refer to sawmill and sawblades,[],,not_started
+REG-FIX-055,1.4.31,Soaking Pot doesn't save progress between game loads,[],,not_started
+REG-FIX-056,1.4.29,Pit Kiln and Soaking Pot output quantities don't respect the output quantities set in the recipe [(#305)](https://github.com/codetaylor/pyrotech-1.12/issues/305),"[""305""]",,not_started
+REG-FIX-057,1.4.29,Hwyla and TOP don't display correct Pit Kiln and Soaking Pot output quantities,[],,not_started
+REG-FIX-058,1.4.28,Inserting liquid from stackable containers voids container & liquid [(#236)](https://github.com/codetaylor/artisan-worktables-1.12/issues/236),"[""236""]",,not_started
+REG-FIX-059,1.4.28,**Required:**,[],,not_started
+REG-FIX-060,1.4.28,Athenaeum >= 1.18.1,[],,not_started
+REG-FIX-061,1.4.27,Ghost Image of the Reinforced Shelf model shows missing textures on the side [(#300)](https://github.com/codetaylor/pyrotech-1.12/issues/300),"[""300""]",,not_started
+REG-FIX-062,1.4.26,Pyrotech bucket crash with Agricraft water tank [(#294)](https://github.com/codetaylor/pyrotech-1.12/issues/294),"[""294""]",,not_started
+REG-FIX-063,1.4.25,Hothead cosmetic effect should only work for patrons [(#292)](https://github.com/codetaylor/pyrotech-1.12/issues/292),"[""292""]",,not_started
+REG-FIX-064,1.4.25,Improved performance of Hothead effect,[],,not_started
+REG-FIX-065,1.4.24,"Self-replicating, infinite lag when pit burn recipe fails to locate the given block [(#291)](https://github.com/codetaylor/pyrotech-1.12/issues/291)","[""291""]",,not_started
+REG-FIX-066,1.4.23,Missing all JEI recipes when CraftTweaker isn't installed [(#285)](https://github.com/codetaylor/pyrotech-1.12/issues/285),"[""285""]",,not_started
+REG-FIX-067,1.4.23,ZS method removeWitherForgeRecipes does not work [(#286)](https://github.com/codetaylor/pyrotech-1.12/issues/286),"[""286""]",,not_started
+REG-FIX-068,1.4.22,Improved config documentation [(#280)](https://github.com/codetaylor/pyrotech-1.12/issues/280),"[""280""]",,not_started
+REG-FIX-069,1.4.22,Wither Forge fire does not animate with VanillaFix installed [(#282)](https://github.com/codetaylor/pyrotech-1.12/issues/282),"[""282""]",,not_started
+REG-FIX-070,1.4.21,Worktable eats Silent Gear crafts [(#262)](https://github.com/codetaylor/pyrotech-1.12/issues/262),"[""262""]",,not_started
+REG-FIX-071,1.4.21,Item Fire Charge should ignite the following:,[],,not_started
+REG-FIX-072,1.4.21,Campfire,[],,not_started
+REG-FIX-073,1.4.21,Pit Kiln,[],,not_started
+REG-FIX-074,1.4.21,Bloomery / Wither Forge,[],,not_started
+REG-FIX-075,1.4.21,Stone / Brick Machines,[],,not_started
+REG-FIX-076,1.4.21,Pit / Refractory Burn,[],,not_started
+REG-FIX-077,1.4.21,Bloomery fire does not animate with VanillaFix installed,[],,not_started
+REG-FIX-078,1.4.20,Broken guidebook links [(#270)](https://github.com/codetaylor/pyrotech-1.12/issues/270),"[""270""]",,not_started
+REG-FIX-079,1.4.19,"Snow accumulates on top of Bloomery, Wither Forge, Stone Collector, Refractory Collector [(#172)](https://github.com/codetaylor/pyrotech-1.12/issues/172)","[""172""]",,not_started
+REG-FIX-080,1.4.18,Combining items doesn't make an outcome (worktable) [(#252)](https://github.com/codetaylor/pyrotech-1.12/issues/252),"[""252""]",,not_started
+REG-FIX-081,1.4.18,Worktable deleting Silent's Gear items [(#262)](https://github.com/codetaylor/pyrotech-1.12/issues/262),"[""262""]",,not_started
+REG-FIX-082,1.4.17,Normal custom recipes added via CrT not shown in JEI worktable category [(#142)](https://github.com/codetaylor/pyrotech-1.12/issues/142),"[""142""]",,not_started
+REG-FIX-083,1.4.16,ToP error when viewing filled Mechanical Compactor [(#260)](https://github.com/codetaylor/pyrotech-1.12/issues/260),"[""260""]",,not_started
+REG-FIX-084,1.4.16,Duplicate Ash item in creative tabs,[],,not_started
+REG-FIX-085,1.4.16,Looking at pit ash doesn't display with Waila and has a broken name with ToP [(#259)](https://github.com/codetaylor/pyrotech-1.12/issues/259),"[""259""]",,not_started
+REG-FIX-086,1.4.15,ToP error when viewing filled Bloomery [(#258)](https://github.com/codetaylor/pyrotech-1.12/issues/258),"[""258""]",,not_started
+REG-FIX-087,1.4.14,Blacklisting Smelting Recipes for Campfire visually enables all non-blacklisted Furnace recipes in JEI [(#257)](https://github.com/codetaylor/pyrotech-1.12/issues/257),"[""257""]",,not_started
+REG-FIX-088,1.4.13,Two-tall machine interactions don't work,[],,not_started
+REG-FIX-089,1.4.12,Class cast exception when holding use button and moving between two different devices [(#246)](https://github.com/codetaylor/pyrotech-1.12/issues/246),"[""246""]",,not_started
+REG-FIX-090,1.4.11,Class cast exception when hammering a bloom [(#242)](https://github.com/codetaylor/pyrotech-1.12/issues/242),"[""242""]",,not_started
+REG-FIX-091,1.4.10,"Silk touch on iron+ tier pickaxes should not drop cobbled versions of andesite, diorite, granite, and limestone [(#238)](https://github.com/codetaylor/pyrotech-1.12/issues/238)","[""238""]",,not_started
+REG-FIX-092,1.4.10,Faucets can't be used with crucibles [(#234)](https://github.com/codetaylor/pyrotech-1.12/issues/234),"[""234""]",,not_started
+REG-FIX-093,1.4.9,Bloomery / Wither Forge slag exploit [(#237)](https://github.com/codetaylor/pyrotech-1.12/issues/237),"[""237""]",,not_started
+REG-FIX-094,1.4.8,Campfire output stack size should not be limited to one [(#235)](https://github.com/codetaylor/pyrotech-1.12/issues/235),"[""235""]",,not_started
+REG-FIX-095,1.4.7,Crash when a lit campfire burns the block below [(#231)](https://github.com/codetaylor/pyrotech-1.12/issues/231),"[""231""]",,not_started
+REG-FIX-096,1.4.6,Mod does not replace lit furnaces [(#227)](https://github.com/codetaylor/pyrotech-1.12/issues/227),"[""227""]",,not_started
+REG-FIX-097,1.4.5,Dependency load order with Waila and ToP,[],,not_started
+REG-FIX-098,1.4.5,Mouse event handler shouldn't load on the server,[],,not_started
+REG-FIX-099,1.4.5,Waila plugins should not load on the server,[],,not_started
+REG-FIX-100,1.4.4,Lapis and redstone anvil recipes don't give correct output amount [(#217)](https://github.com/codetaylor/pyrotech-1.12/issues/217),"[""217""]",,not_started
+REG-FIX-101,1.4.3,Fossil Ore -> Bone Shard silk touch dupe [(#212)](https://github.com/codetaylor/pyrotech-1.12/issues/212),"[""212""]",,not_started
+REG-FIX-102,1.4.3,Grass -> Grass Clump silk touch dupe,[],,not_started
+REG-FIX-103,1.4.3,Coal Ore -> Coal silk touch dupe,[],,not_started
+REG-FIX-104,1.4.2,Pyrotechnic Esoterica doesn't open on server [(#211)](https://github.com/codetaylor/pyrotech-1.12/issues/211),"[""211""]",,not_started
+REG-FIX-105,1.4.1,Rocks don't drop when broken [(#208)](https://github.com/codetaylor/pyrotech-1.12/issues/208),"[""208""]",,not_started
+REG-FIX-106,1.4.0,Pit Kiln only plays wood placement sound for the last log placed,[],,not_started
+REG-FIX-107,1.4.0,Piles of wood chips yield unexpected quantities when broken [(#143)](https://github.com/codetaylor/pyrotech-1.12/issues/143),"[""143""]",,not_started
+REG-FIX-108,1.4.0,Tongs should not take damage when a player is in creative mode,[],,not_started
+REG-FIX-109,1.4.0,Can't set harvest level of Pyrotech tools with Tool Progression mod [(#164)](https://github.com/codetaylor/pyrotech-1.12/issues/164),"[""164""]",,not_started
+REG-FIX-110,1.3.13,Crash when breaking a lit campfire with the bloomery module disabled [(#189)](https://github.com/codetaylor/pyrotech-1.12/issues/189),"[""189""]",,not_started
+REG-FIX-111,1.3.12,Crash with SpongeForge plugin Grief Prevention [(#176)](https://github.com/codetaylor/pyrotech-1.12/issues/176),"[""176""]",,not_started
+REG-FIX-112,1.3.10,Snow accumulates on top of machines [(#172)](https://github.com/codetaylor/pyrotech-1.12/issues/172),"[""172""]",,not_started
+REG-FIX-113,1.3.10,Duplicate line in TOP display for tanks [(#173)](https://github.com/codetaylor/pyrotech-1.12/issues/173),"[""173""]",,not_started
+REG-FIX-114,1.3.10,Drains and Collectors missing TOP display,[],,not_started
+REG-FIX-115,1.3.9,Startup crash caused by setting `DISABLE_YOUR_PATREON_EFFECTS` to `true`,[],,not_started
+REG-FIX-116,1.3.8,Slag glass furnace recipe should be in the bloomery module and not the refractory module,[],,not_started
+REG-FIX-117,1.3.7,No Cog sound for Mechanical Mulcher [(#162)](https://github.com/codetaylor/pyrotech-1.12/issues/162),"[""162""]",,not_started
+REG-FIX-118,1.3.7,Worktable.blacklistAllVanillaRecipes() does not remove blacklisted recipes from JEI [(#165)](https://github.com/codetaylor/pyrotech-1.12/issues/165),"[""165""]",,not_started
+REG-FIX-119,1.3.6,Wood chip pile doesn't work in a pit burn [(#161)](https://github.com/codetaylor/pyrotech-1.12/issues/161),"[""161""]",,not_started
+REG-FIX-120,1.3.5,Block of iron and gold only give 1 ingot when broken on an anvil [(#158)](https://github.com/codetaylor/pyrotech-1.12/issues/158),"[""158""]",,not_started
+REG-FIX-121,1.3.4,JEI plugin for Refractory module will fail to load under certain conditions [(#154)](https://github.com/codetaylor/pyrotech-1.12/issues/154),"[""154""]",,not_started
+REG-FIX-122,1.3.3,Custom CrT drying recipes don't work [(#153)](https://github.com/codetaylor/pyrotech-1.12/issues/153),"[""153""]",,not_started
+REG-FIX-123,1.3.2,Grass Path block should drop dirt and grass clumps [(#146)](https://github.com/codetaylor/pyrotech-1.12/issues/146),"[""146""]",,not_started
+REG-FIX-124,1.3.1,`/ptlang` command uses the wrong text component,[],,not_started
+REG-FIX-125,1.3.1,"Base duration modifier for Pit Kiln, Crude / Drying Rack, Soaking Pot, Pit / Refractory Burn not reflected in JEI [(#144)](https://github.com/codetaylor/pyrotech-1.12/issues/144)","[""144""]",,not_started
+REG-FIX-126,1.3.1,Refractory Kiln uses Stone Kiln recipes instead of its own recipes [(#144)](https://github.com/codetaylor/pyrotech-1.12/issues/144),"[""144""]",,not_started
+REG-FIX-127,1.3.0,Smelting recipes added by the mod were also being removed by the mod,[],,not_started
+REG-FIX-128,1.3.0,Hammering the bloom sometimes destroys nearby water sources [(#113)](https://github.com/codetaylor/pyrotech-1.12/issues/113),"[""113""]",,not_started
+REG-FIX-129,1.3.0,Can put Cooked Fish back into the Campfire to produce Cooked Fish [(#114)](https://github.com/codetaylor/pyrotech-1.12/issues/114),"[""114""]",,not_started
+REG-FIX-130,1.3.0,Some recipes can't be removed [(#110)](https://github.com/codetaylor/pyrotech-1.12/issues/110),"[""110""]",,not_started
+REG-FIX-131,1.3.0,Pit Burn remove method removing recipes added by CrT also [(#141)](https://github.com/codetaylor/pyrotech-1.12/issues/141),"[""141""]",,not_started
+REG-FIX-132,1.2.9,Crash when other mods throw an exception during a call to their block's `Block#getItem` method [(#139)](https://github.com/codetaylor/pyrotech-1.12/issues/139),"[""139""]",,not_started
+REG-FIX-133,1.2.8,Crash on startup | ArrayIndexOutOfBoundsException [(#133)](https://github.com/codetaylor/pyrotech-1.12/issues/133),"[""133""]",,not_started
+REG-FIX-134,1.2.7,Worktable whitelist / blacklist doesn't work [(#125)](https://github.com/codetaylor/pyrotech-1.12/issues/125),"[""125""]",,not_started
+REG-FIX-135,1.2.6,ArrayIndexOutOfBoundsException when using a whitelisted non-axe tool with the chopping block [(#124)](https://github.com/codetaylor/pyrotech-1.12/issues/124),"[""124""]",,not_started
+REG-FIX-136,1.2.5,ZenScript method to whitelist campfire fuel doesn't work [(#121)](https://github.com/codetaylor/pyrotech-1.12/issues/121),"[""121""]",,not_started
+REG-FIX-137,1.2.4,Crash when using igniter blocks [(#107)](https://github.com/codetaylor/pyrotech-1.12/issues/107),"[""107""]",,not_started
+REG-FIX-138,1.2.3,Unfired Clay Shears should not work as shears with 238 durability [(#100)](https://github.com/codetaylor/pyrotech-1.12/issues/100),"[""100""]",,not_started
+REG-FIX-139,1.2.2,Config files prefixed with `.` are not correctly imported by the Twitch app (#96),"[""96""]",,not_started
+REG-FIX-140,1.2.2,Removed vanilla crafting recipes still showing up in JEI (#97),"[""97""]",,not_started
+REG-FIX-141,1.2.1,Missing config option to disable stick drops from leaves: `DROP_STICKS_FROM_LEAVES` in the `TWEAKS` section of `.core.cfg`,[],,not_started
+REG-FIX-142,1.1.7,Mulched Farmland should not sound like stone (#90),"[""90""]",,not_started
+REG-FIX-143,1.1.7,Templates of refractory machines showing wrong machine tooltip (#89),"[""89""]",,not_started
+REG-FIX-144,1.1.7,Crash when using Tongs (#88),"[""88""]",,not_started
+REG-FIX-145,1.1.6,Having an open rock bag suppresses pick-up noises of other items (#62),"[""62""]",,not_started
+REG-FIX-146,1.1.6,Mycelium blocks should drop dirt clumps when broken (#83),"[""83""]",,not_started
+REG-FIX-147,1.1.6,Custom CrT Worktable recipes improperly displayed in JEI,[],,not_started
+REG-FIX-148,1.1.5,Snow collects on and fences connect to drying racks (#76),"[""76""]",,not_started
+REG-FIX-149,1.1.5,Farmland blocks should drop dirt clumps like dirt blocks,[],,not_started
+REG-FIX-150,1.1.5,Mulched Farmland blocks should drop dirt clumps like dirt blocks,[],,not_started
+REG-FIX-151,1.1.4,Can't remove crude drying rack recipes (#73),"[""73""]",,not_started
+REG-FIX-152,1.1.4,"Contrary to the proclamations of popular literature, a stone bucket does not last longer than a stone bucket (#74)","[""74""]",,not_started
+REG-FIX-153,1.1.4,Fluid rendering crash mod conflict,[],,not_started
+REG-FIX-154,1.1.4,Light update issues when world is first loaded,[],,not_started
+REG-FIX-155,1.1.3,CrT Burn method `addFailureItem` should take `IItemStack` not `ItemStack`,[],,not_started
+REG-FIX-156,1.1.2,CrT Burn method `setFluidProduced` should take `ILiquidStack` not `FluidStack`,[],,not_started
+REG-FIX-157,1.1.2,Wood compat generated recipe name conflicts (#67),"[""67""]",,not_started
+REG-FIX-158,1.1.1,Design oversight in the wood compat .json file (#67),"[""67""]",,not_started
+REG-FIX-159,1.1.1,Mobs spinning on rocks (#68),"[""68""]",,not_started
+REG-FIX-160,1.1.0,Conflict with TE causing all wood recipes to output a Chopping Block (#17),"[""17""]",,not_started
+REG-FIX-161,1.1.0,Refractory Sawmill recipe tab no longer shows in JEI (#60),"[""60""]",,not_started
+REG-FIX-162,1.0.9,Sawmill recipes that use a blade the machine is not configured to use should not be displayed in JEI,[],,not_started
+REG-FIX-163,1.0.9,"Advancement, Simply Slabs, does not check metadata (#58)","[""58""]",,not_started
+REG-FIX-164,1.0.8,Duplicate advancement title (#45),"[""45""]",,not_started
+REG-FIX-165,1.0.7,Lapis block gives dandelion yellow in anvil (#35),"[""35""]",,not_started
+REG-FIX-166,1.0.7,NPE when hammering a bloom from the creative tab (#38),"[""38""]",,not_started
+REG-FIX-167,1.0.7,Chopping block should not sound like stone (#40),"[""40""]",,not_started
+REG-FIX-168,1.0.7,Refractory glass should not sound like stone (#41),"[""41""]",,not_started
+REG-FIX-169,1.0.7,"Stash, crate, shelf should not sound like stone (#42)","[""42""]",,not_started
+REG-FIX-170,1.0.6,Crash when pit burn is lit with door placed on top (door should be placed on the side anyway) (#28),"[""28""]",,not_started
+REG-FIX-171,1.0.5,Recipe left in worktable doesn't work after logging out and back in,[],,not_started
+REG-FIX-172,1.0.5,"Duplicate crude axe recipe in guidebook, missing crude hoe",[],,not_started
+REG-FIX-173,1.0.5,Worktable voids items when it breaks from running out of durability (#24),"[""24""]",,not_started
+REG-FIX-174,1.0.5,"Anvil recipe conflict for stone, removed stone -> cobblestone hammer recipe (#23)","[""23""]",,not_started
+REG-FIX-175,1.0.4,Removed conflicting bone meal anvil recipes (#18),"[""18""]",,not_started
+REG-FIX-176,1.0.4,Hammer check should occur before pickaxe check (#19),"[""19""]",,not_started
+REG-FIX-177,1.0.4,Dedicated server crash (#21),"[""21""]",,not_started
+REG-FIX-178,1.0.3,Build filename missing MC version,[],,not_started
+REG-FIX-179,1.0.3,Dedicated server crash (#15),"[""15""]",,not_started
+REG-FIX-180,1.0.3,Advancements fail to load when Patchouli mod is not available (#9),"[""9""]",,not_started
+REG-FIX-181,1.0.3,Campfire book recipe should not register when Patchouli mod is not available,[],,not_started
+REG-FIX-182,1.0.3,Notes: Players will now receive the root Pyrotech advancement when they pick up any item from the mod or open the Patchouli book given at the start.,[],,not_started
+REG-FIX-183,1.0.2,Error with Thermal Expansion (#8),"[""8""]",,not_started
+REG-FIX-184,1.0.1,Repeated grammatical error in guidebook (#10),"[""10""]",,not_started
+REG-FIX-185,1.0.1,Dedicated server crash (#11),"[""11""]",,not_started

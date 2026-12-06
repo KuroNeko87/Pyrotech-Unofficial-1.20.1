@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "exclude": [
+    "pyrotech:crude_drying_rack/crude_drying/paper"
+  ]
+}

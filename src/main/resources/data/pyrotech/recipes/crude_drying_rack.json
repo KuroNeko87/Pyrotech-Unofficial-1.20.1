@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "athenaeum:module_enabled",
+      "mod": "pyrotech",
+      "module": "tech.basic"
+    }
+  ],
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "FF"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:rods/wooden"
+    },
+    "F": {
+      "item": "pyrotech:plant_fibers"
+    }
+  },
+  "result": {
+    "item": "pyrotech:crude_drying_rack",
+    "count": 1
+  }
+}

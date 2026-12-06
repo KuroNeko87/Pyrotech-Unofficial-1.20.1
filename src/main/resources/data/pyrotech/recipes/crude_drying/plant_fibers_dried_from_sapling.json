@@ -1,0 +1,17 @@
+{
+  "type": "pyrotech:crude_drying",
+  "conditions": [
+    {
+      "type": "athenaeum:module_enabled",
+      "mod": "pyrotech",
+      "module": "tech.basic"
+    }
+  ],
+  "ingredient": {
+    "tag": "minecraft:saplings"
+  },
+  "result": {
+    "item": "pyrotech:plant_fibers_dried"
+  },
+  "time": 12000
+}
