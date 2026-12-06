@@ -31,7 +31,9 @@ Ordering note (from the brief): the data architecture (`lib/data`, recipe codecs
 Progress (2026-12-05): M3 drying: the crude drying rack is at full feature parity and the drying rack is ported with its remaining gaps assigned to M2, M5, M8 and M12 (KI-18), both delivered through Athenaeum A2–A5 (closed, run 20261205-214528).
 
 ## Coordinated schedule with Athenaeum
-The step-by-step lock-step plan lives in Athenaeum `docs/ROADMAP.md` §2. Rule: any Athenaeum gap found while porting Pyrotech becomes an Athenaeum patch release in a coordinated change set, never a workaround inside Pyrotech.
+The step-by-step lock-step plan lives in Athenaeum `docs/ROADMAP.md` §2. Rule: any Athenaeum gap found while porting Pyrotech becomes an Athenaeum release in a coordinated change set (new API: minor release; fix: patch release), never a workaround inside Pyrotech.
+
+**After Athenaeum 1.0.0 (A7.5 transition review, docs/ATHENAEUM_REUSE.md):** Pyrotech depends on `[1.20.1-1.0.0,1.20.1-2.0.0)` and raises the lower bound only when it needs a later Athenaeum release. Every Athenaeum 1.12 class Pyrotech used has a disposition; five gaps remain, each assigned to its first consumer: `LIFOStackHandler` (campfire, M2), `DynamicStackHandler` (compost bin, compacting bin, M3), `LargeDynamicStackHandler` (pit kiln, pit ash, M3), fluid-container zones (`InteractionBucketBase`; soaking pot, barrel, M3) and `LargeDynamicItemLimitedStackHandler` (bags, M4). Each is designed and released in Athenaeum when that device is ported. Pyrotech's progress is no longer gated by Athenaeum milestones: M2 can start except for the campfire, which waits for the first gap release.
 
 ## Suggested task breakdown for M1 (revised)
 1. Athenaeum A1 + Gradle spike (both projects build, both mods load in `runClient`).
