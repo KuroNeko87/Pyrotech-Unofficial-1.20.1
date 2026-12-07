@@ -1,5 +1,7 @@
 # Project Status
 
+**Athenaeum 1.0.0 (2026-12-06):** Pyrotech depends on Athenaeum `[1.20.1-1.0.0,1.20.1-2.0.0)`; built and smoke-tested against the 1.20.1-1.0.0 release artifacts on clean production servers (Athenaeum run 20261206-211133). Next: M2 per PORTING_ROADMAP; the five Athenaeum gaps follow their first consumers (docs/ATHENAEUM_REUSE.md).
+
 **Last verified state (2026-12-04 10:45):** the M1 scaffold is fully verified on the maintainer's machine, together with Athenaeum A1 (Athenaeum run 20261204-103338: sibling and published-jar builds, dev runtime, dedicated server, client). Recipe inheritance ordering is verified (KI-02 resolved). Next: Athenaeum A2, with the crude drying rack as Pyrotech's first consumer (Athenaeum A2_PLAN §3), then M1a content.
 
 | Milestone | Status | Audit |
